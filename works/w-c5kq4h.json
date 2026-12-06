@@ -18,5 +18,12 @@
   ],
   "ensemble": "string-quartet",
   "movements": 2,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1921,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet,_Op.3_(Berg,_Alban)",
+    "publisher": "Robert Lienau (Schlesinger), Berlin",
+    "checked": "2026-12-06: IMSLP work page",
+    "note": "Some sources say 1920 (paid for by Berg). OpenScore's source is the later Universal Edition (U.E. 7537, about 1925)."
+  }
 }

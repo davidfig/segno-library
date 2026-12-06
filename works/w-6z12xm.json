@@ -18,5 +18,12 @@
   ],
   "ensemble": "string-quartet",
   "movements": 3,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1925,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet,_Op.44_(Krzy%C5%BCanowska,_Halina)",
+    "publisher": "J. Hamelle, Paris (J. 7266 H.)",
+    "checked": "2026-12-06: IMSLP work page",
+    "note": "Undated (IMSLP: '1920s?'). 1925 is the latest it can be: in Hamelle's plate table her Op. 45 (plate 7316) is 1925 and plate 6974 is 1921 (https://imslp.org/wiki/Hamelle)."
+  }
 }

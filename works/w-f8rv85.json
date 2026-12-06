@@ -13,5 +13,12 @@
   ],
   "ensemble": "string-quartet",
   "movements": 4,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1914,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet_in_E_minor_(Smyth,_Ethel)",
+    "publisher": "Universal Edition, Vienna (U.E. 5352)",
+    "checked": "2026-12-06: IMSLP work page",
+    "note": "Revised version of 1912."
+  }
 }

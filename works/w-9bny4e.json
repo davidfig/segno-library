@@ -13,5 +13,11 @@
   ],
   "ensemble": "string-quartet",
   "movements": 4,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1922,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet_in_E_minor_(Delius,_Frederick)",
+    "publisher": "Augener, London (16074 R)",
+    "checked": "2026-12-06: IMSLP work page"
+  }
 }

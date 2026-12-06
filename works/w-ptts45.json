@@ -13,5 +13,12 @@
   ],
   "ensemble": "string-quartet",
   "movements": 4,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1905,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet_in_F_major_(Ravel,_Maurice)",
+    "publisher": "G. Astruc, Paris (G. 39 A); revised edition Durand, 1910",
+    "checked": "2026-12-06: IMSLP work page",
+    "note": "OpenScore's source file (IMSLP #335585) has since been removed from IMSLP, so which edition it was can't be checked; probably the 1910 Durand parts. Either edition is before 1930."
+  }
 }

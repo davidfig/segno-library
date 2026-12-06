@@ -18,5 +18,12 @@
   ],
   "ensemble": "string-quartet",
   "movements": 4,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1902,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet_No.1,_Op.13_(Nielsen,_Carl)",
+    "publisher": "Wilhelm Hansen, Copenhagen (plate 12574)",
+    "checked": "2026-12-06: IMSLP work page",
+    "note": "Revised version of 1898."
+  }
 }

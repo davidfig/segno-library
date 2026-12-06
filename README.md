@@ -66,7 +66,7 @@ To try a local build in Segno, run in Segno's browser console:
 
 | Source | Status |
 |---|---|
-| [OpenScore String Quartets](https://github.com/OpenScore/StringQuartets) (CC0) | Imported: 196 scores with MusicXML in the repo; 24 held until their publication years are recorded. One score has no .mxl yet. |
+| [OpenScore String Quartets](https://github.com/OpenScore/StringQuartets) (CC0) | Imported: 196 scores with MusicXML in the repo, 195 published. Amy Beach's Op. 89 is held: first published in 1994, so it's under US copyright. One score has no .mxl yet. |
 | [OpenScore Lieder](https://github.com/OpenScore/Lieder) (CC0) | Next for singers. |
 | [Mutopia](https://www.mutopiaproject.org/) (PD, CC BY, CC BY-SA) | Planned; needs a LilyPond → MusicXML path. |
 | Born-digital PDFs from IMSLP and Wikimedia Commons | Planned, by hand, through Segno's PDF reader. No automated downloading from IMSLP. |

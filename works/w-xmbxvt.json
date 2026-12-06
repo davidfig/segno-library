@@ -18,5 +18,11 @@
   ],
   "ensemble": "string-quartet",
   "movements": 3,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1919,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet,_Op.83_(Elgar,_Edward)",
+    "publisher": "Novello, London (plate 14566)",
+    "checked": "2026-12-06: IMSLP work page"
+  }
 }

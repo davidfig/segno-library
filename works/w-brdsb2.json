@@ -18,5 +18,12 @@
   ],
   "ensemble": "string-quartet",
   "movements": 3,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1920,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet_No.2,_Op.17_(Bart%C3%B3k,_B%C3%A9la)",
+    "publisher": "Universal Edition, Vienna (U.E. 6371-72)",
+    "checked": "2026-12-06: IMSLP work page",
+    "note": "OpenScore's source may be the 1939 Boosey & Hawkes reprint (B.&H. 9041); check it adds no new editorial material."
+  }
 }

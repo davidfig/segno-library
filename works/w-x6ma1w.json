@@ -18,5 +18,12 @@
   ],
   "ensemble": "string-quartet",
   "movements": 3,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1994,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet,_Op.89_(Beach,_Amy_Marcy)",
+    "publisher": "A-R Editions, Madison (MUSA vol. 3, ed. Adrienne Fried Block)",
+    "checked": "2026-12-06: IMSLP work page",
+    "note": "Unpublished until 1994, so under US copyright until at least 2047, and the 1994 critical edition has its own copyright. Held, even though OpenScore marks its transcription CC0."
+  }
 }

@@ -18,5 +18,12 @@
   ],
   "ensemble": "string-quartet",
   "movements": 3,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1911,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet_No.1,_Sz.40_(Bart%C3%B3k,_B%C3%A9la)",
+    "publisher": "Rózsavölgyi és Társa, Budapest (R. & Co. 3287)",
+    "checked": "2026-12-06: IMSLP work page",
+    "note": "Undated print; IMSLP gives [1911]."
+  }
 }

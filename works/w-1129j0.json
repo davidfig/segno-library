@@ -18,5 +18,12 @@
   ],
   "ensemble": "string-quartet",
   "movements": 4,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1892,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet_No.1,_Op.35_(Indy,_Vincent_d%27)",
+    "publisher": "J. Hamelle, Paris (J. 3286 H)",
+    "checked": "2026-12-06: IMSLP work page",
+    "note": "IMSLP's estimate (ca. 1892); undated edition."
+  }
 }

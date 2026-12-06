@@ -13,5 +13,11 @@
   ],
   "ensemble": "string-quartet",
   "movements": 3,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1923,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet_in_A_minor,_R11_(Moeran,_Ernest_John)",
+    "publisher": "J. & W. Chester, London (J.W.C. 231)",
+    "checked": "2026-12-06: IMSLP work page"
+  }
 }

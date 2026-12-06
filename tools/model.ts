@@ -46,6 +46,8 @@ export interface Work {
   composed?: number
   /** Year first published. The US half of the public-domain rule needs it. */
   published?: number
+  /** Where the publication year comes from, and anything a reviewer should know (an estimate, a later edition). */
+  publishedSource?: { url: string; publisher?: string; note?: string; checked: string }
   /** Instruments it was written for, from INSTRUMENTS. */
   instrumentation: string[]
   ensemble: Ensemble

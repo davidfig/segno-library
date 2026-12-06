@@ -18,5 +18,12 @@
   ],
   "ensemble": "string-quartet",
   "movements": 4,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1896,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet_No.1,_Op.11_(Suk,_Josef)",
+    "publisher": "N. Simrock, Berlin (plate 10761)",
+    "checked": "2026-12-06: IMSLP work page",
+    "note": "Hofmeister records it in 1897. Original version (Suk wrote a new finale in 1915)."
+  }
 }

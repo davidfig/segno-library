@@ -18,5 +18,12 @@
   ],
   "ensemble": "string-quartet",
   "movements": 4,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1912,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet,_Op.6_(M%C3%BCller-Hermann,_Johanna)",
+    "publisher": "Self-published, then Universal Edition, Vienna (U.E. 3710), 1912",
+    "checked": "2026-12-06: IMSLP work page",
+    "note": "IMSLP: first published 'before 1912', self-published; the UE edition is 1912."
+  }
 }

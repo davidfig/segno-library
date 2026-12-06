@@ -19,5 +19,12 @@
   ],
   "ensemble": "string-quartet",
   "movements": 4,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1881,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet_in_A_major,_Op.2_(Strauss,_Richard)",
+    "publisher": "Joseph Aibl, Leipzig",
+    "checked": "2026-12-06: IMSLP work page",
+    "note": "Hofmeister's Monatsbericht 1881, p. 247."
+  }
 }

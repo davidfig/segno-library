@@ -12,5 +12,12 @@
   ],
   "ensemble": "string-quartet",
   "movements": 4,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1926,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet_(Cras,_Jean)",
+    "publisher": "Rouart, Lerolle & Cie., Paris (R. L. 11459)",
+    "checked": "2026-12-06: IMSLP work page",
+    "note": "Composed 1909, published 1926."
+  }
 }

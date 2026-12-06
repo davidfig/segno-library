@@ -12,5 +12,11 @@
   ],
   "ensemble": "string-quartet",
   "movements": 4,
-  "genre": "string quartet"
+  "genre": "string quartet",
+  "published": 1925,
+  "publishedSource": {
+    "url": "https://imslp.org/wiki/String_Quartet_No.1_(Schulhoff,_Erwin)",
+    "publisher": "Universal Edition, Vienna (UE 8172)",
+    "checked": "2026-12-06: IMSLP work page"
+  }
 }
