@@ -85,7 +85,14 @@
         "note": "8 of 4 quarters"
       }
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "pass",
+      "notes": "Partial review (exceptions, page 1 and movement openings only). Looked at pages 1, 10, 25, 44, 62, 78, 96, 97, 113, 127: title, composer, part names, clefs, and the key, time signature and tempo at the start of the Introduzione, Sonatas I-VII and Il Terremoto (D minor 4/4; Bb 3/4; C minor C; E major C; F minor 3/4; A major C with pickup; G minor C; Eb 3/4 with pickup; C minor 3/4). All match the work. The 4 bars that don't add up are one bar: Sonata VI (Consummatum est), bar 3, all four parts, 8 of 4. It is the held last note of the unison 'Consummatum est' motto, written as a breve under a fermata in every part, so the overlong bar is the edition's notation of a free held note, not a counting mistake. Worth a glance against the IMSLP source if anyone has it open (a whole note would also be normal here), but it plays correctly either way."
+    }
   },
   "revisions": [
     {

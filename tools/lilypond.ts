@@ -47,7 +47,8 @@ export interface LyEvent {
 export type LyScore = LyEvent[]
 
 /** Run LilyPond on a file and return each \score's events. */
-export function lilypondEvents(file: string): LyScore[] {
+/** LilyPond's events for each \\score; with `staff`, only that staff's (its context id or part of its instrument name). */
+export function lilypondEvents(file: string, staff?: string): LyScore[] {
   const dir = mkdtempSync(join(tmpdir(), 'segno-ly-'))
   try {
     const src = join(dir, basename(file))
@@ -62,7 +63,7 @@ export function lilypondEvents(file: string): LyScore[] {
     execFileSync(
       'lilypond',
       ['-dinclude-settings=' + join(ROOT, 'tools/ly/segno-events.ly'), '-dno-print-pages', '-dno-point-and-click', '-o', join(dir, 'out'), src],
-      { cwd: dir, stdio: 'pipe', env: { ...process.env, SEGNO_EVENTS: events } },
+      { cwd: dir, stdio: 'pipe', env: { ...process.env, SEGNO_EVENTS: events, SEGNO_STAFF: staff ?? '' } },
     )
     return parseEvents(readFileSync(events, 'utf8'))
   } finally {
@@ -130,12 +131,22 @@ interface LyMeasure {
   ending?: { number: string; type: 'start' | 'stop' | 'discontinue' }
   /** The number of the ending that stops here. */
   endingStop?: string
-  tempo?: { log?: number; dots: number; count?: string; text?: string }
+  /** `hidden`: the metronome mark is for playback only (LilyPond's Score.tempoHideNote). */
+  tempo?: { log?: number; dots: number; count?: string; hidden?: boolean; text?: string }
   /** Shorter than its time signature at the start (a pickup). */
   pickup?: boolean
   length: Frac
   timeNow: [number, number]
+  /** The first of a run of whole-bar rests that LilyPond wrote as one (R1*4): how many bars it covers. */
+  multiRest?: number
+  /** Marks over the start of the bar: a rehearsal mark, a segno, a coda, words. */
+  marks?: { kind: 'rehearsal' | 'segno' | 'coda' | 'words'; text: string }[]
+  /** Words at the end of the bar, at its bar line: "Fine", "D.S. al Fine". */
+  endMarks?: string[]
 }
+
+/** Marks LilyPond prints at the bar line where something ends, so they belong to the bar before. */
+const END_MARK = /^(fine|d\.\s*[cs]\.|da capo|dal segno|to coda|al coda)/i
 
 const VALVES = /^[0-3](?:\s*[0-3])*$/
 
@@ -180,6 +191,12 @@ export function measures(score: LyScore): LyMeasure[] {
       }
       if (e.kind === 'repeat' && e.fields[0] === 'end-repeat' && lastMeasure) lastMeasure.repeatEnd = true
       if (e.kind === 'volta' && e.fields[0] === '#f' && lastMeasure) lastMeasure.endingStop = ending ?? '1'
+      if (e.kind === 'mark') {
+        const text = e.fields.slice(1).join(' ').trim()
+        const kind = e.fields[0] === 'words' && /scripts\.segno/.test(text) ? 'segno' : e.fields[0] === 'words' && /scripts\.coda/.test(text) ? 'coda' : (e.fields[0] as 'rehearsal' | 'segno' | 'coda' | 'words')
+        if (kind === 'words' && END_MARK.test(text) && isZero(e.pos) && lastMeasure) (lastMeasure.endMarks ??= []).push(text)
+        else if (kind !== 'words' || text) (measureFor(e.pos[0] < 0 ? e.bar - 0.5 : e.bar).marks ??= []).push({ kind, text: kind === 'segno' || kind === 'coda' ? '' : text })
+      }
     }
     const time_ = step.find((e) => e.kind === 'time')
     if (time_) time = [Number(time_.fields[0]), Number(time_.fields[1])]
@@ -226,8 +243,8 @@ export function measures(score: LyScore): LyMeasure[] {
           break
         }
         case 'tempo': {
-          const [log, dots, count, ...text] = e.fields
-          m.tempo = { log: log ? Number(log) : undefined, dots: Number(dots || 0), count: count || undefined, text: text.join(' ').trim() || undefined }
+          const [log, dots, count, hide, ...text] = e.fields
+          m.tempo = { log: log ? Number(log) : undefined, dots: Number(dots || 0), count: count || undefined, hidden: hide === '#t', text: text.join(' ').trim() || undefined }
           break
         }
         case 'repeat':
@@ -287,6 +304,12 @@ export function measures(score: LyScore): LyMeasure[] {
     for (const n of notes) {
       if (n.pitch && pendingTie.some((p) => p.pitch?.some((a) => n.pitch!.some((b) => a.step === b.step && a.octave === b.octave)))) n.tiedFrom = true
     }
+    // LilyPond draws no tie to a different note (a `~` meant as a slur), so neither do we
+    if (!first?.grace) {
+      for (const p of pendingTie) {
+        if (!notes.some((n) => n.pitch?.some((b) => p.pitch?.some((a) => a.step === b.step && a.octave === b.octave)))) p.tie = false
+      }
+    }
     // a first bar that starts late is a pickup too (\set Timing.measurePosition, or a partial without \partial)
     if (measure.notes.length === 0 && out.length === 1 && step[0]!.pos[0] > 0 && !step[0]!.grace) measure.pickup = true
     measure.notes.push(...notes)
@@ -295,6 +318,36 @@ export function measures(score: LyScore): LyMeasure[] {
     if (!first?.grace) {
       lastNotes = notes
       pendingTie = notes.filter((n) => n.tie)
+    }
+  }
+  return splitMultiRests(out)
+}
+
+/**
+ * LilyPond hears R1*4 as one rest four bars long, in one bar. Write it as four bars of rest: the first says how many
+ * there are (a multi-bar rest), and the bar's marks go to the first bar (key, time, tempo, a repeat or ending that
+ * starts) or the last (a bar line, a repeat or ending that stops).
+ */
+function splitMultiRests(measures: LyMeasure[]): LyMeasure[] {
+  const out: LyMeasure[] = []
+  for (const m of measures) {
+    const bar = frac(m.timeNow[0], m.timeNow[1])
+    const rest = m.notes.length === 1 && m.notes[0]!.measureRest ? m.notes[0]! : undefined
+    const count = rest && cmp(m.length, bar) > 0 ? (m.length[0] * bar[1]) / (m.length[1] * bar[0]) : 1
+    if (!rest || !Number.isInteger(count) || count < 2) {
+      out.push(m)
+      continue
+    }
+    for (let k = 0; k < count; k++) {
+      const firstBar = k === 0
+      const lastBar = k === count - 1
+      out.push({
+        notes: [{ ...rest, length: bar, ...(firstBar ? {} : { texts: [], dynamics: [], wedges: [], slurs: [], articulations: [] }) }],
+        length: bar,
+        timeNow: m.timeNow,
+        ...(firstBar ? { time: m.time, key: m.key, clef: m.clef, tempo: m.tempo, repeatStart: m.repeatStart, ending: m.ending, multiRest: count, marks: m.marks } : {}),
+        ...(lastBar ? { barline: m.barline, repeatEnd: m.repeatEnd, endingStop: m.endingStop, endMarks: m.endMarks } : {}),
+      })
     }
   }
   return out
@@ -458,17 +511,23 @@ export function musicXml(sections: Section[], meta: ScoreMeta, today = new Date(
       if (i === 0 && section.heading) {
         x.push(`<direction placement="above"><direction-type><words font-weight="bold" font-size="12">${esc(section.heading)}</words></direction-type></direction>`)
       }
+      for (const mark of m.marks ?? []) {
+        const type =
+          mark.kind === 'rehearsal' ? `<rehearsal font-weight="bold">${esc(mark.text)}</rehearsal>` : mark.kind === 'segno' ? '<segno/>' : mark.kind === 'coda' ? '<coda/>' : `<words>${esc(mark.text)}</words>`
+        x.push(`<direction placement="above"><direction-type>${type}</direction-type></direction>`)
+      }
       if (m.tempo) {
         const t = m.tempo
         const types: string[] = []
         if (t.text) types.push(`<direction-type><words font-weight="bold">${esc(t.text)}</words></direction-type>`)
         const [lo, hi] = (t.count ?? '').split('-').map(Number)
-        if (t.log !== undefined && lo) {
+        if (t.log !== undefined && lo && !t.hidden) {
           types.push(`<direction-type><metronome><beat-unit>${TYPES[t.log]}</beat-unit>${'<beat-unit-dot/>'.repeat(t.dots)}<per-minute>${hi ? `${lo}–${hi}` : lo}</per-minute></metronome></direction-type>`)
         }
         // playback speed, in quarters a minute
         const quarters = lo && t.log !== undefined ? Math.round(lo * (4 / 2 ** t.log) * (2 - 1 / 2 ** t.dots)) : undefined
         if (types.length) x.push(`<direction placement="above">${types.join('')}${quarters ? `<sound tempo="${quarters}"/>` : ''}</direction>`)
+        else if (quarters) x.push(`<sound tempo="${quarters}"/>`)
       }
       first = false
       for (const n of m.notes) {
@@ -526,10 +585,16 @@ export function musicXml(sections: Section[], meta: ScoreMeta, today = new Date(
           }
           if (nt.length) e.push(`<notations>${nt.join('')}</notations>`)
           e.push('</note>')
+          // a multi-bar rest goes in <attributes> of its own, after the bar's directions: sharing one with the clef makes
+          // Verovio draw the clef again after the rest, and directions after it are lost
+          if (m.multiRest) x.push(`<attributes><measure-style><multiple-rest>${m.multiRest}</multiple-rest></measure-style></attributes>`)
           x.push(e.join(''))
         }
       }
       const last = i === section.measures.length - 1
+      for (const text of m.endMarks ?? []) {
+        x.push(`<direction placement="above"><direction-type><words halign="right" font-style="italic">${esc(text)}</words></direction-type></direction>`)
+      }
       const style = m.barline ? BARLINES[m.barline] : last ? 'light-heavy' : undefined
       if (style || m.repeatEnd || m.endingStop || m.barline?.startsWith(':')) {
         const repeat = m.repeatEnd || m.barline?.startsWith(':')
@@ -599,7 +664,25 @@ export function verify(scores: LyScore[], xml: string): string[] {
     }
   }
   // chords were folded into one note per pitch on both sides; compare as sorted multisets per section-relative moment
-  const key = (list: string[]) => list
+  // a run of rests one after another is the same silence however it's split (R1*4 is written as four bars)
+  const key = (list: string[]) => {
+    const merged: string[] = []
+    for (const item of list) {
+      const prev = merged.at(-1)
+      const p = prev && /^r@(-?\d+)\/(\d+):(\d+)\/(\d+)$/.exec(prev)
+      const c = /^r@(-?\d+)\/(\d+):(\d+)\/(\d+)$/.exec(item)
+      if (p && c) {
+        const end = add(frac(Number(p[1]), Number(p[2])), frac(Number(p[3]), Number(p[4])))
+        if (cmp(end, frac(Number(c[1]), Number(c[2]))) === 0) {
+          const length = add(frac(Number(p[3]), Number(p[4])), frac(Number(c[3]), Number(c[4])))
+          merged[merged.length - 1] = `r@${p[1]}/${p[2]}:${length.join('/')}`
+          continue
+        }
+      }
+      merged.push(item)
+    }
+    return merged
+  }
   const a = key(want)
   const b = key(got)
   const diffs: string[] = []
@@ -635,7 +718,7 @@ if (import.meta.main) {
   const ly = readFileSync(file, 'utf8')
   const head = lyHeader(ly)
   const headings = scoreHeadings(ly)
-  const scores = lilypondEvents(file)
+  const scores = lilypondEvents(file, process.env.SEGNO_STAFF)
   const sections = scores.map((s, i) => ({ heading: scores.length > 1 ? (headings[i] ?? String(i + 1)) : undefined, measures: measures(s) }))
   const xml = musicXml(sections, {
     title: head.title ?? basename(file),

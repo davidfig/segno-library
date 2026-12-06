@@ -715,7 +715,17 @@
         "note": "2 of 3 quarters"
       }
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "issues",
+      "notes": "Partial review (exceptions, page 1 and movement openings only). Looked at pages 1, 39, 51, 54, 57 and 76 and the MusicXML of the failing run. Title, composer, part names, clefs and movement openings (I. 4/4 Allegro moderato, II. Intermezzo 4/8 with pickup, III. 3/4 Adagio ma non troppo, IV. 2/4 Allegro giocoso) look right. All 130 bars that don't add up have one cause: in movement II the first-time ending (unnumbered bar X1, #310) changes to 6/8, and nothing changes back to 4/8 at the second-time ending, so every bar from bar 70 to the movement's end (bar 106) holds 4/8 music under a 6/8 signature.",
+      "issues": [
+        "All four parts, movement II bar 70 (page 51, second-time ending after the 6/8 first-time bar): missing a return to 4/8. Bars 70-106 (to the end of the movement, page 57) each hold four eighths but run on under the 6/8 set by the first-time ending. Should add a 4/8 time signature at bar 70 in all parts."
+      ]
+    }
   },
   "revisions": [
     {

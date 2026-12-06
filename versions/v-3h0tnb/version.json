@@ -85,7 +85,14 @@
         "note": "1 of 2 quarters"
       }
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "pass",
+      "notes": "Partial review (exceptions, page 1 and movement openings only). Looked at pages 1 and 79: title (Grosse Fuge in B-flat major, Op.133), composer (Beethoven), part names, clefs and the Overtura opening (6/8, G major key signature, fermatas in bars 2 and 10) right. The 4 bars that don't add up are bar 662 in all four parts: the last bar of the 2/4 'Meno mosso e moderato' is a deliberate short bar of one quarter (Violin 1 finishes its phrase, the others rest) with a fermata on the closing eighth rest in every part, before the 6/8 'Allegro molto e con brio'; it is consistent across parts and the next bar is unnumbered (X1) in the edition, so it is an intended irregular bar, not an error. Unrelated tool bug: the packet header shows the work as 'Op. 133 ([object Object])' because tools/review.ts line 210 joins the catalogue array of objects; the work record itself is fine."
+    }
   },
   "revisions": [
     {

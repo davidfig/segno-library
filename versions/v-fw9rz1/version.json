@@ -80,7 +80,14 @@
         "note": "0.5 of 6 quarters"
       }
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "pass",
+      "notes": "Partial review (exceptions, page 1 and movement openings only). Looked at pages 1, 15, 53, 58 and 105 and the MusicXML of the failing bar. Title, composer, part names and clefs look right, and so do the openings of I (Lento, 4/4), II (3/4, attacca), the Introduzione (Allegro, cut time, after bar 367 of II) and III (Allegro vivace, cut time). The 3 bars that don't add up are bar 322 of the last movement (page 105), flagged in Vn1, Vn2 and Vc; the viola has the same bar but passes because of an extra empty voice. All four parts hold one eighth rest there, under the 3/2 Adagio, right before the 4/4 Più largo at bar 323. It is consistent across the parts and nothing is missing from bars 321 or 323, which both add up. So it reads as a deliberately short bar (an eighth-rest breath, or the tail of an irregular bar 321 split off by the transcriber), not lost notes. Without the source I can't confirm whether the edition prints it as its own bar; worth a look if the edition's bar numbering matters."
+    }
   },
   "revisions": [
     {

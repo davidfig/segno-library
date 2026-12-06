@@ -85,7 +85,14 @@
         "note": "9.5 of 4 quarters"
       }
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "pass",
+      "notes": "Partial review (exceptions, page 1 and movement openings only). Looked at pages 1, 17, 25, 31 and 35 and the MusicXML of the failing bar. Title, composer, part names, clefs, keys and time signatures at each movement opening look right (I. A major 6/8 Allegro di molto e scherzando, II. E major cut time Adagio cantabile, III. A major 3/4 Menuetto, IV. A major 4/4 Fuga a 3 soggetti). The 4 bars that don't add up are movement II bar 47 in all parts, a written-out first-violin cadenza under a fermata (half note, a run of eighths, then two quarters) while the lower parts hold a fermata rest. It is a free bar, as in the edition, not an error."
+    }
   },
   "revisions": [
     {

@@ -85,7 +85,17 @@
         "note": "4 of 3 quarters"
       }
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "issues",
+      "notes": "Partial review (exceptions, page 1 and movement openings only). Looked at pages 1, 27, 52, 62 and 71 and the MusicXML of the failing bar. Title ('Intimate Letters'), composer, part names, clefs and movement openings (I. 2/4 Andante, II. 3/8 Adagio, III. 9/8 Moderato with pickup, IV. 2/4 Allegro) look right. The 4 bars that don't add up are movement III bar 84 (rehearsal 7, Adagio, page 62) in all parts. The printed music is a correct 3/4 bar, but each part starts with an invisible quarter rest (print-object=no), apparently added to give playback time for the fermata and caesura before it, so the bar holds 4 beats.",
+      "issues": [
+        "All four parts, movement III bar 84 (page 62, rehearsal 7, Adagio 3/4): a hidden quarter rest (print-object=no) at the start of the bar makes it 4 beats long in 3/4. Remove the invisible rest so the bar is the printed 3/4 (the fermata over the barline and the caesura already mark the pause)."
+      ]
+    }
   },
   "revisions": [
     {

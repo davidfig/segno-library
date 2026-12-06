@@ -85,7 +85,17 @@
         "note": "2.98125 of 3 quarters"
       }
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "issues",
+      "notes": "Partial review (exceptions, page 1 and movement openings only). Looked at pages 1, 27, 37, 42, 43, 52, 65, 72: title (String Quartet in F major), composer (Ravel), part names right; movement openings consistent. The 4 bars that don't add up are fine: Violin 2 and cello III bar 78 are 27 sixteenths at 9:4 (nine per beat) and viola II bars 121-122 are 36 sixteenths at 18:8; both fill the bar exactly, and the shortfall is only rounding in the <duration> values (53 instead of 53.33 divisions). One real error found in the cello's clefs, below. Cosmetic: the IV tempo mark shows two missing glyphs and the 'du talon' texts overlap; Violin 2 II bar 123 has a voice-3 D4 doubling the chord, drawn with a stray small tuplet.",
+      "issues": [
+        "Violoncello, II bar 95 to III bar 4 (pages 37-53): the part switches to tenor clef at II bar 89 for its high passage and never returns to bass clef, so ~110 bars of low writing (B-flat2, F2, E2, C2 pedals, e.g. the F2 whole notes in bars 119-123 on pages 42-43, and III bars 1-4 on page 52) sit on many ledger lines below a tenor staff. Pitches are right; the bass clef is missing at II bar 95 (tenor again only where the part goes high, e.g. bars 107-110), through to III bar 4. III bar 5 has the edition's own tenor clef change and III bar 9 its bass clef, which confirms a lost F clef before that. Fix: add F4 clef at II bar 95 (and wherever the edition returns to bass after later tenor passages)."
+      ]
+    }
   },
   "revisions": [
     {

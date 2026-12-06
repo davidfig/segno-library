@@ -1,0 +1,29 @@
+{
+  "title": "Bist du bei mir",
+  "aliases": [
+    "Bach",
+    "BWV 508",
+    "Anna Magdalena notebook",
+    "aria",
+    "trumpet"
+  ],
+  "catalogue": [
+    {
+      "system": "BWV",
+      "number": "508"
+    }
+  ],
+  "genre": "aria",
+  "era": "Baroque",
+  "links": {
+    "mutopia": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=257"
+  },
+  "id": "w-a8jj07",
+  "composers": [
+    "p-gqay23"
+  ],
+  "instrumentation": [
+    "brass.trumpet"
+  ],
+  "ensemble": "solo"
+}

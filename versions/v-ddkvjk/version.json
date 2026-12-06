@@ -1,0 +1,62 @@
+{
+  "id": "v-ddkvjk",
+  "work": "w-2sex4x",
+  "kind": "arrangement",
+  "credits": [
+    {
+      "name": "Shamim Mohamed",
+      "role": "arranger"
+    },
+    {
+      "name": "Mutopia Project",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "mutopia",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=256",
+    "id": "256",
+    "pinned": "https://www.mutopiaproject.org/ftp/GounodC/AveMaria/AveMaria.ly",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "PD",
+    "attribution": "Mutopia Project, arranged by Shamim Mohamed",
+    "statedAt": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=256"
+  },
+  "conversion": {
+    "method": "lilypond",
+    "tool": "LilyPond 2.26.0 (running Guile 3.0), tools/lilypond.ts",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Trumpet in B♭",
+      "instrument": "brass.trumpet",
+      "bars": 41
+    }
+  ],
+  "bars": 41,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "41/41",
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "pass",
+      "notes": "Bars 1–41 compared note by note with the Mutopia PDF: notes, ties, dynamics and hairpins match; the 4-bar opening rest draws without a stray clef. The source's 'Moderato' heading isn't shown."
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "074ac6400aff5b0350636da0a2416ad0d4cfb456577fd4655b775a311bc3cbe2",
+      "bytes": 2382,
+      "date": "2026-12-06",
+      "note": "Converted from LilyPond (Ave Maria)"
+    }
+  ]
+}

@@ -207,7 +207,7 @@ async function packet(id: string | undefined, args: string[]) {
   const md = [
     `# Review packet: ${work.title} (${v.id}, revision ${v.revisions.at(-1)!.rev})`,
     '',
-    `- Work: ${work.title}${work.catalogue ? ` (${Object.values(work.catalogue).join(', ')})` : ''}, ${composers}; published ${work.published ?? '?'}; ${work.movements ?? '?'} movements`,
+    `- Work: ${work.title}${work.catalogue ? ` (${work.catalogue.map((c) => `${c.system} ${c.number}`).join(', ')})` : ''}, ${composers}; published ${work.published ?? '?'}; ${work.movements ?? '?'} movements`,
     `- Version: ${v.kind}${v.basedOn?.edition ? `, based on ${v.basedOn.edition}` : ''}; from ${v.source.site} (${v.source.url}); converted by ${v.conversion.method}`,
     `- Licence: ${v.licence.id}, "${v.licence.attribution}"`,
     `- The file says: title "${facts.title || facts.movementTitle}", composer "${facts.composer}", rights "${facts.rights}"`,

@@ -426,7 +426,14 @@
         "note": "3 of 2 quarters"
       }
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "pass",
+      "notes": "Partial review (exceptions, page 1 and movement openings only). Looked at pages 1, 36, 50, 74 (title, composer, part names, clefs, keys, time signatures at each movement start: I Allegro 4/4 C, II Mesto 3/4 Ab-minor sig, III Molto tranquillo 2/4 with pickup, IV Allegro energico 6/8) and 116-119 for the failing run, plus the MusicXML of bars 337-365. The 73 bars that don't add up (Violin 1 338-365, Violin 2 341-346 and 349-365, Viola 356-365, Cello 347-348 and 356-365, all '3 of 2') are one cause: a genuine polymetric passage at the end of the finale where individual staves switch to a local 2/4 against the global 6/8 (MuseScore local time signatures). Every bar is still exactly a 6/8 bar long (72 divisions), with the 2/4 notes written as hidden 2:3 duplets with time-modification, so the music and its timing are right; the checker measures them against the part's own 2/4. Note for tooling, not the file: Verovio draws 2/4 on all four staves at bar 338 and never shows the later per-staff switches (Violin 2 6/8 at 347, 2/4 at 349; Cello 2/4 at 347, 6/8 at 349; Viola and Cello 2/4 at 356), so the engraved pages 117-120 mislabel the meter for the staves still in 6/8."
+    }
   },
   "revisions": [
     {

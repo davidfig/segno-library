@@ -1,0 +1,65 @@
+{
+  "id": "v-6zb793",
+  "work": "w-vtbbdr",
+  "kind": "arrangement",
+  "basedOn": {
+    "edition": "an IMSLP edition (Mutopia names no edition)"
+  },
+  "credits": [
+    {
+      "name": "Cyprien Lecourt",
+      "role": "arranger"
+    },
+    {
+      "name": "Mutopia Project",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "mutopia",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1864",
+    "id": "1864",
+    "pinned": "https://www.mutopiaproject.org/ftp/HandelGF/BWV351/LaRej/LaRej.ly",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "PD",
+    "attribution": "Mutopia Project, arranged by Cyprien Lecourt",
+    "statedAt": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1864"
+  },
+  "conversion": {
+    "method": "lilypond",
+    "tool": "LilyPond 2.26.0 (running Guile 3.0), tools/lilypond.ts",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Trumpet in B♭",
+      "instrument": "brass.trumpet",
+      "bars": 20
+    }
+  ],
+  "bars": 20,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "20/20",
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "pass",
+      "notes": "Bars 1–20 compared note by note with the Mutopia PDF (trumpet staff, pages 1–2). The source's ties between different notes (bars 13–19), which LilyPond doesn't draw, are now dropped."
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "f5aeec52d47ef5cb0ad0eed1ab1175260e45fb2248cde804dde168bfb86dca96",
+      "bytes": 2180,
+      "date": "2026-12-06",
+      "note": "Converted from LilyPond (La Réjouissance)"
+    }
+  ]
+}

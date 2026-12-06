@@ -85,7 +85,14 @@
         "note": "4.5 of 1.5 quarters"
       }
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "pass",
+      "notes": "Partial review (exceptions, page 1 and movement openings only). Looked at pages 1, 36, 43, 44: title (String Quartet in G minor, W 2a.1), composer (Viotti), part names and clefs right; openings of I (3/4, 2 flats), II (Andante 3/8, 3 flats, eighth pickup) and III (Allegretto 6/8, 2 flats, pickup) consistent across parts. The 4 bars that don't add up are II bar 61 in all four parts: Violin 1's written-out 'ad libitum' cadenza between two fermatas, with the other parts holding fermata notes. A legitimate free bar."
+    }
   },
   "revisions": [
     {

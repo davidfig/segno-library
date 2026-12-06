@@ -5,6 +5,10 @@
 
 \version "2.24.0"
 
+%% Old Mutopia taglines call \maintainer as a markup command, which LilyPond no longer has; an empty one lets them
+%% compile (the tagline isn't used here).
+#(define-markup-command (maintainer layout props) () (interpret-markup layout props ""))
+
 #(define segno-events-port #f)
 
 #(define (segno-out . fields)
@@ -42,40 +46,56 @@
 #(define (segno-line context kind . rest)
    (apply segno-out kind (segno-moment context) (ly:context-property context 'currentBarNumber) (segno-position context) rest))
 
+%% $SEGNO_STAFF, when set, keeps only the notes and staff marks of one staff: the Staff context's id ("staffA") or
+%% part of its instrument name ("Trp"). Score-wide marks (time, tempo, repeats, bar lines) are always kept.
+#(define (segno-wanted? context)
+   (let ((want (getenv "SEGNO_STAFF")))
+     (or (not want) (string-null? want)
+         (let* ((staff (if (eq? (ly:context-name context) 'Staff) context (ly:context-find context 'Staff)))
+                (id (and staff (ly:context-id staff)))
+                (name (and staff (ly:context-property staff 'instrumentName))))
+           (or (and (string? id) (string=? id want))
+               (and (markup? name) (string-contains-ci (markup->string name) want)))))))
+
+#(define (segno-staff-line context kind . rest)
+   (if (segno-wanted? context) (apply segno-line context kind rest)))
+
 #(define (segno-voice-engraver context)
    (make-engraver
     (listeners
      ((note-event engraver event)
       (let ((p (ly:event-property event 'pitch)))
         (if (ly:pitch? p)
-            (apply segno-line context "note"
+            (apply segno-staff-line context "note"
                    (append (segno-pitch p) (segno-duration (ly:event-property event 'duration)))))))
      ((rest-event engraver event)
-      (apply segno-line context "rest" (segno-duration (ly:event-property event 'duration))))
+      (apply segno-staff-line context "rest" (segno-duration (ly:event-property event 'duration))))
+     ((multi-measure-text-event engraver event)
+      (segno-staff-line context "text" (segno-dir event) (segno-text (ly:event-property event 'text))))
      ((multi-measure-rest-event engraver event)
-      (apply segno-line context "mmrest" (segno-duration (ly:event-property event 'duration))))
-     ((tie-event engraver event) (segno-line context "tie"))
-     ((slur-event engraver event) (segno-line context "slur" (ly:event-property event 'span-direction)))
-     ((phrasing-slur-event engraver event) (segno-line context "slur" (ly:event-property event 'span-direction)))
+      (apply segno-staff-line context "mmrest" (segno-duration (ly:event-property event 'duration))))
+     ((tie-event engraver event) (segno-staff-line context "tie"))
+     ((slur-event engraver event) (segno-staff-line context "slur" (ly:event-property event 'span-direction)))
+     ((phrasing-slur-event engraver event) (segno-staff-line context "slur" (ly:event-property event 'span-direction)))
      ((articulation-event engraver event)
-      (segno-line context "artic" (ly:event-property event 'articulation-type) (segno-dir event)))
-     ((breathing-event engraver event) (segno-line context "breathe"))
-     ((fingering-event engraver event) (segno-line context "finger" (ly:event-property event 'digit)))
+      (segno-staff-line context "artic" (ly:event-property event 'articulation-type) (segno-dir event)))
+     ((breathing-event engraver event) (segno-staff-line context "breathe"))
+     ((fingering-event engraver event) (segno-staff-line context "finger" (ly:event-property event 'digit)))
      ((text-script-event engraver event)
-      (segno-line context "text" (segno-dir event) (segno-text (ly:event-property event 'text))))
-     ((dynamic-event engraver event) (segno-line context "dynamic" (ly:event-property event 'text)))
-     ((crescendo-event engraver event) (segno-line context "cresc" (ly:event-property event 'span-direction)))
-     ((decrescendo-event engraver event) (segno-line context "decresc" (ly:event-property event 'span-direction)))
+      (segno-staff-line context "text" (segno-dir event) (segno-text (ly:event-property event 'text))))
+     ((dynamic-event engraver event) (segno-staff-line context "dynamic" (ly:event-property event 'text)))
+     ((crescendo-event engraver event) (segno-staff-line context "cresc" (ly:event-property event 'span-direction)))
+     ((decrescendo-event engraver event) (segno-staff-line context "decresc" (ly:event-property event 'span-direction)))
      ((tuplet-span-event engraver event)
       (let ((f (ly:event-property event 'ratio)))
-        (segno-line context "tuplet" (ly:event-property event 'span-direction)
+        (segno-staff-line context "tuplet" (ly:event-property event 'span-direction)
                     (if (number? f) (number->string f) ""))))
      ((text-span-event engraver event)
       (let* ((props (ly:context-grob-definition context 'TextSpanner))
              (details (assoc-get 'bound-details props '()))
              (left (assoc-get 'left details '()))
              (text (assoc-get 'text left #f)))
-        (segno-line context "span" (ly:event-property event 'span-direction) (if text (segno-text text) "")))))))
+        (segno-staff-line context "span" (ly:event-property event 'span-direction) (if text (segno-text text) "")))))))
 
 #(define (segno-score-engraver context)
    (let ((time #f) (bar #f) (repeats #f))
@@ -91,8 +111,24 @@
                       (if (eqv? (ly:event-property event 'span-direction) STOP)
                           "#f"
                           (string-join (map number->string (if (list? numbers) numbers '())) ",")))))
+       ;; marks: a rehearsal mark (its label, or "" for "\mark \default"), a segno, a coda, or words ("Fine", "D.S. al Fine")
+       ((rehearsal-mark-event engraver event)
+        (let* ((label (ly:event-property event 'label))
+               (n (if (number? label) label (ly:context-property context 'rehearsalMark)))
+               (format (ly:context-property context 'rehearsalMarkFormatter)))
+          (segno-line context "mark" "rehearsal"
+                      (cond ((markup? label) (segno-text label))
+                            ((and (number? n) (procedure? format)) (segno-text (format n context)))
+                            ((number? n) n)
+                            (else "")))))
+       ((segno-mark-event engraver event) (segno-line context "mark" "segno" ""))
+       ((coda-mark-event engraver event) (segno-line context "mark" "coda" ""))
+       ((section-label-event engraver event) (segno-line context "mark" "words" (segno-text (ly:event-property event 'text))))
+       ((ad-hoc-mark-event engraver event)
+        ;; a segno or coda drawn as a glyph (musicglyph "scripts.segno") comes out as its name: tools/lilypond.ts reads it
+        (segno-line context "mark" "words" (segno-text (ly:event-property event 'text))))
        ((tempo-change-event engraver event)
-        ;; unit (log, dots), beats a minute (or a range "120-132"), and any words
+        ;; unit (log, dots), beats a minute (or a range "120-132"), whether the number is hidden, and any words
         (let ((unit (ly:event-property event 'tempo-unit))
               (count (ly:event-property event 'metronome-count))
               (text (ly:event-property event 'text)))
@@ -100,6 +136,7 @@
                       (if (ly:duration? unit) (ly:duration-log unit) "")
                       (if (ly:duration? unit) (ly:duration-dot-count unit) "")
                       (cond ((number? count) count) ((pair? count) (ly:format "~a-~a" (car count) (cdr count))) (else ""))
+                      (if (eq? #t (ly:context-property context 'tempoHideNote)) "#t" "#f")
                       (if (null? text) "" (segno-text text))))))
       ((process-music engraver)
        (let ((t (ly:context-property context 'timeSignatureFraction)))
@@ -127,13 +164,13 @@
                (alts (map cdr alist))
                (sharps (length (filter positive? alts)))
                (flats (length (filter negative? alts))))
-          (segno-line context "key" (- sharps flats)))))
+          (segno-staff-line context "key" (- sharps flats)))))
       ((process-music engraver)
        (let ((g (ly:context-property context 'clefGlyph))
              (p (ly:context-property context 'clefPosition))
              (o (ly:context-property context 'clefTransposition)))
          (if (and (string? g) (not (equal? (list g p o) clef)))
-             (begin (set! clef (list g p o)) (segno-line context "clef" g p (if (number? o) o 0)))))))))
+             (begin (set! clef (list g p o)) (segno-staff-line context "clef" g p (if (number? o) o 0)))))))))
 
 \layout {
   \context { \Score \consists #segno-score-engraver }

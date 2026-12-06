@@ -70,7 +70,18 @@
         "note": "2.9895833333333335 of 3 quarters"
       }
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "issues",
+      "notes": "Partial review (exceptions, page 1 and movement openings only). Looked at pages 1, 41, 58, 65, 69, 75: title, composer, part names, clefs, and keys/time signatures at each movement start (I Adagio/Allegro appassionato E minor 6/8; II Adagio molto 3/4 three flats; III Allegretto grazioso A major 6/8; IV Allegro agitato 2/4 one sharp). Music, clefs and ranges look right. The 1 bar that doesn't add up is fine: movement III bar 103, Violin 1, 2.99 of 3, is an 11-in-the-time-of-6 sixteenth run (eighth rest + 4 sixteenths + 11:6 group = a full 6/8 bar); the shortfall is MuseScore rounding 720/11 to 65 divisions per note at divisions=480, not a musical error. Found raw MuseScore rich-text markup leaking into two text directions (importer should strip the tags and map the ScoreText coda glyph).",
+      "issues": [
+        "All four parts, movement III bar 1 (page 58): direction text reads 'II<sup>da</sup> Volta <b><i>pp sempre' with literal HTML tags; should be 'II da Volta pp sempre' (2nd time pp sempre), tags stripped and styling applied or dropped.",
+        "Violin 1, movement III bar 65 (page 65): direction reads 'to Coda <font size=\"13\"></font><font face=\"ScoreText\"></font>' followed by a missing-glyph box; should be 'to Coda' with the coda sign (U+1D10C), tags stripped."
+      ]
+    }
   },
   "revisions": [
     {

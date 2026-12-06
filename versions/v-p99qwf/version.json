@@ -1,0 +1,62 @@
+{
+  "id": "v-p99qwf",
+  "work": "w-a8jj07",
+  "kind": "arrangement",
+  "credits": [
+    {
+      "name": "Shamim Mohamed",
+      "role": "arranger"
+    },
+    {
+      "name": "Mutopia Project",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "mutopia",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=257",
+    "id": "257",
+    "pinned": "https://www.mutopiaproject.org/ftp/BachJS/BWV508/BistDuBeiMir/BistDuBeiMir.ly",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "PD",
+    "attribution": "Mutopia Project, arranged by Shamim Mohamed",
+    "statedAt": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=257"
+  },
+  "conversion": {
+    "method": "lilypond",
+    "tool": "LilyPond 2.26.0 (running Guile 3.0), tools/lilypond.ts",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Trumpet in B♭",
+      "instrument": "brass.trumpet",
+      "bars": 45
+    }
+  ],
+  "bars": 45,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "45/45",
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "pass",
+      "notes": "Bars 1–45 compared note by note with the Mutopia PDF: notes, slurs, dynamics, trills and rehearsal marks 1–8 match. The source's 'Moderato' heading isn't shown."
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "88afc54759ac0087a8f8be4e8dc8be606b3d9b13576524aa51d9585f17b7feef",
+      "bytes": 2881,
+      "date": "2026-12-06",
+      "note": "Converted from LilyPond (Aria)"
+    }
+  ]
+}

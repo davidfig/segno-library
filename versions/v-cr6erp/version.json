@@ -1,0 +1,66 @@
+{
+  "id": "v-cr6erp",
+  "work": "w-7nwykx",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "the composer’s manuscript, typeset with his permission",
+    "year": 2015
+  },
+  "credits": [
+    {
+      "name": "Silas Brown",
+      "role": "engraver"
+    },
+    {
+      "name": "Mutopia Project",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "mutopia",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2044",
+    "id": "2044",
+    "pinned": "https://www.mutopiaproject.org/ftp/BrownCJ/wedding/wedding.ly",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC-BY-4.0",
+    "attribution": "Chris Brown, Wedding Music; typeset by Silas Brown for the Mutopia Project",
+    "statedAt": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2044"
+  },
+  "conversion": {
+    "method": "lilypond",
+    "tool": "LilyPond 2.26.0 (running Guile 3.0), tools/lilypond.ts",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Trumpet in B♭",
+      "instrument": "brass.trumpet",
+      "bars": 42
+    }
+  ],
+  "bars": 42,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "42/42",
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "pass",
+      "notes": "Bars 1–42 of the trumpet part compared note by note with the Mutopia PDF: notes, articulations, dynamics, the 6/4 bar, the segno at bar 5, Fine at bar 17 and D.S. al Fine at the end all match."
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "151cb5d86b47abe2c5841f1f64efacca94644d917f863f607a0d631e81bfe591",
+      "bytes": 2622,
+      "date": "2026-12-06",
+      "note": "Converted from LilyPond (Wedding Music)"
+    }
+  ]
+}

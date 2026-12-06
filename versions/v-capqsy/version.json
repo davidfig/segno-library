@@ -115,7 +115,18 @@
         "note": "3 of 4.5 quarters"
       }
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "issues",
+      "notes": "Partial review (exceptions, page 1 and movement openings only). Looked at pages 1, 9, 10, 34, 94, 102 and the MusicXML of the failing bars. Title, composer, part names, clefs and movement openings (I. 9/8 Moderato, II. 2/4 Allegro molto capriccioso, III. 4/4 Lento) look right. Of the 10 bars that don't add up: movement III bars 81 and 83 (Vn1/Va bar 81, Vn2/Va bar 83) are fine; the small gliss. sixteenths are exported as <cue/> notes and the checker counts them as zero, but the voice fills 4/4 (half + quarter + hidden eighth rest + two 16ths). The other 6 are real errors in movement I, listed below.",
+      "issues": [
+        "All four parts, movement I bar 58 (page 10): six eighths under the 9/8 that bar 56 sets (hidden, print-object=no), and a printed 9/8 follows at bar 59. Should be 6/8: add a 6/8 time signature at bar 58 (hidden like bar 56's 9/8 if the source prints none).",
+        "Violoncello, movement I bars 54-55 (page 9): cello alone has a time signature of '3+4/8' (7/8) at bar 54 while the other parts have 6/8 at rehearsal 8. Each bar holds six eighths. Should be 6/8 like the other parts; the mismatch also makes the cello's barlines fall out of line with the others on page 9."
+      ]
+    }
   },
   "revisions": [
     {

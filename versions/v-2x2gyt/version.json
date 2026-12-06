@@ -75,7 +75,14 @@
         "note": "0.5 of 2 quarters"
       }
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "pass",
+      "notes": "Partial review (exceptions, page 1 and movement openings only). Looked at pages 1, 34, 44, 57: title (String Quartet No.2, H.115), composer (Frank Bridge), part names and clefs right; openings of I (4/4, 2 flats), II (4/8, 2 sharps, eighth pickup) and III (2/4, 4 sharps, eighth pickup) consistent across parts. The 2 bars that don't add up, Violin 1 II bars 1 and 76, are full once cue notes count: Violin 1 carries the edition's small-note cues ('Vla.' in bar 1, 'Cello' in bars 0 and 76-77, in bass clef), correctly marked <cue/> in the MusicXML, and the checker leaves cue notes out of the bar total. The same cues explain Violin 1's out-of-range D2-F#3 findings in II bars 0-1 and 76-78. No error in the file; the checker should count cue notes toward bar length and leave them out of range checks."
+    }
   },
   "revisions": [
     {

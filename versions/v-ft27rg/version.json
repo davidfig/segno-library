@@ -81,7 +81,14 @@
         "note": "4.9375 of 4 quarters"
       }
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "pass",
+      "notes": "Partial review (exceptions, page 1 and movement openings only). Looked at pages 1, 47, 67, 101 and 102 and the MusicXML of the failing bar. Title, composer, part names, clefs, keys and time signatures at each movement opening look right (I. D major 4/4 Lent et soutenu, II. B-flat 3/4 Lent et calme, III. F major 4/4 with an eighth pickup, IV. C 4/4 Récit., assez lent et librement déclamé). The 4 bars that don't add up are movement IV bar 9 in all parts (4.9375 of 4). It is a free recitative bar: a fermata trill on a dotted half, then an unmeasured 32nd/64th run up to bar 10, while the other parts hold a fermata rest. That is a free bar, not an error. Minor cosmetic note, not counted as an issue: the tempo texts at movements II and III show empty brackets, 'Lent et calme ( )' and 'Assez modéré ()et dans le sentiment…', where a note symbol inside the brackets seems to have been lost in export."
+    }
   },
   "revisions": [
     {

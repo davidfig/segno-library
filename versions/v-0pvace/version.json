@@ -105,7 +105,14 @@
         "note": "22 of 5 quarters"
       }
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "pass",
+      "notes": "Partial review (exceptions, page 1 and movement openings only). Looked at pages 1, 15, 31, 49, 54, 55: title, composer, part names and clefs right; movement openings (II 3/4, III 4/4, IV 5/4) consistent across all four parts. The 8 bars that don't add up are IV bars 20-21 in all four parts: bar 20 carries Violin 1's notated pickup (a 32nd triplet after a caesura) into the cadenza, so the edition stretches the bar by an eighth in every part; bar 21 is Violin 1's 'Cadenza ad libitum' with the others on held fermata notes marked '(Violin 1 cadenza)'. Both are legitimate free bars, as is the cadenza's high F7-B7 (harmonics/flageolet). Cosmetic only: stacked technique texts in III bar 76 Violin 1 overlap, and the III tempo mark's note glyph is missing in the Verovio engraving."
+    }
   },
   "revisions": [
     {

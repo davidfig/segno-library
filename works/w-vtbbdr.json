@@ -1,0 +1,30 @@
+{
+  "title": "La Réjouissance (Music for the Royal Fireworks)",
+  "aliases": [
+    "Royal Fireworks",
+    "Music for the Royal Fireworks",
+    "HWV 351",
+    "Feuerwerksmusik",
+    "trumpet"
+  ],
+  "catalogue": [
+    {
+      "system": "HWV",
+      "number": "351"
+    }
+  ],
+  "composed": 1749,
+  "genre": "suite",
+  "era": "Baroque",
+  "links": {
+    "mutopia": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1864"
+  },
+  "id": "w-vtbbdr",
+  "composers": [
+    "p-516x1d"
+  ],
+  "instrumentation": [
+    "brass.trumpet"
+  ],
+  "ensemble": "solo"
+}

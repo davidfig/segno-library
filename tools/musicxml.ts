@@ -142,7 +142,8 @@ function checkBars(partName: string, measures: Element[], check: ScoreFacts['che
           }
         }
       } else if (el.tagName === 'note') {
-        if (kid(el, 'grace') || kid(el, 'cue') || kid(el, 'chord')) continue
+        // cue notes take time like any other (only grace notes don't)
+        if (kid(el, 'grace') || kid(el, 'chord')) continue
         if (kid(el, 'rest')?.getAttribute('measure') === 'yes') rest = true
         pos += Number(text(kid(el, 'duration')) || 0)
         max = Math.max(max, pos)

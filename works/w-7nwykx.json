@@ -1,0 +1,27 @@
+{
+  "title": "Wedding Music",
+  "aliases": [
+    "C. J. Brown",
+    "trumpet and organ",
+    "wedding",
+    "trumpet"
+  ],
+  "composed": 2015,
+  "genre": "occasional piece",
+  "era": "Modern",
+  "links": {
+    "mutopia": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2044"
+  },
+  "dedicated": {
+    "licence": "CC-BY-4.0",
+    "statedAt": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2044"
+  },
+  "id": "w-7nwykx",
+  "composers": [
+    "p-dfhdsy"
+  ],
+  "instrumentation": [
+    "brass.trumpet"
+  ],
+  "ensemble": "solo"
+}

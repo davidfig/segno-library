@@ -24,7 +24,7 @@ interface PersonInfo {
   display: string
   born: number
   died: number
-  wikidata: string
+  wikidata?: string
 }
 
 interface Book {
@@ -32,6 +32,10 @@ interface Book {
   /** A Mutopia file (downloaded once into cache/) or a path in this repo. */
   ly: { url: string } | { file: string }
   composer: PersonInfo
+  /** In a score of several staves, the one to take: its context id or part of its instrument name. */
+  staff?: string
+  /** Only these \score blocks (0-based), when the file has others: the same music for other instruments. */
+  scores?: number[]
   work: Omit<Work, 'id' | 'composers' | 'instrumentation' | 'ensemble'>
   subtitle?: string
   part: { name: string; abbreviation: string; sound: string; transpose?: { diatonic: number; chromatic: number } }
@@ -40,6 +44,17 @@ interface Book {
 }
 
 const TRUMPET = { name: 'Trumpet in B♭', abbreviation: 'Tpt.', sound: 'brass.trumpet', transpose: { diatonic: -1, chromatic: -2 } }
+
+/** A Mutopia file's source record. */
+function mutopia(id: string, path: string): Book['version']['source'] {
+  return {
+    site: 'mutopia',
+    url: `https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=${id}`,
+    id,
+    pinned: `https://www.mutopiaproject.org/ftp/${path}`,
+    retrieved: today,
+  }
+}
 
 const BOOKS: Book[] = [
   {
@@ -119,6 +134,115 @@ const BOOKS: Book[] = [
     },
     rights: 'Transcribed by Segno from the 1912 edition · CC0 1.0',
   },
+  {
+    key: 'bist-du-bei-mir',
+    ly: { url: 'https://www.mutopiaproject.org/ftp/BachJS/BWV508/BistDuBeiMir/BistDuBeiMir.ly' },
+    composer: { name: 'Stölzel, Gottfried Heinrich', display: 'Gottfried Heinrich Stölzel', born: 1690, died: 1749, wikidata: 'Q544385' },
+    work: {
+      title: 'Bist du bei mir',
+      aliases: ['Bach', 'BWV 508', 'Anna Magdalena notebook', 'aria', 'trumpet'],
+      catalogue: [{ system: 'BWV', number: '508' }],
+      genre: 'aria',
+      era: 'Baroque',
+      links: { mutopia: 'https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=257' },
+    },
+    subtitle: 'Aria, arranged for trumpet (long attributed to J. S. Bach, BWV 508)',
+    part: TRUMPET,
+    version: {
+      kind: 'arrangement',
+      credits: [
+        { name: 'Shamim Mohamed', role: 'arranger' },
+        { name: 'Mutopia Project', role: 'encoder' },
+      ],
+      source: mutopia('257', 'BachJS/BWV508/BistDuBeiMir/BistDuBeiMir.ly'),
+      licence: { id: 'PD', attribution: 'Mutopia Project, arranged by Shamim Mohamed', statedAt: 'https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=257' },
+    },
+    rights: 'Mutopia Project, arranged by Shamim Mohamed · Public domain',
+  },
+  {
+    key: 'ave-maria-gounod',
+    ly: { url: 'https://www.mutopiaproject.org/ftp/GounodC/AveMaria/AveMaria.ly' },
+    composer: { name: 'Gounod, Charles', display: 'Charles Gounod', born: 1818, died: 1893, wikidata: 'Q180278' },
+    work: {
+      title: 'Ave Maria',
+      aliases: ['Bach–Gounod', 'Méditation sur le premier prélude de piano de S. Bach', 'Bach Gounod Ave Maria', 'trumpet'],
+      composed: 1853,
+      genre: 'song',
+      era: 'Romantic',
+      links: { mutopia: 'https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=256' },
+    },
+    subtitle: 'The melody over Bach’s Prelude in C, arranged for trumpet (the accompaniment is not included)',
+    part: TRUMPET,
+    version: {
+      kind: 'arrangement',
+      credits: [
+        { name: 'Shamim Mohamed', role: 'arranger' },
+        { name: 'Mutopia Project', role: 'encoder' },
+      ],
+      source: mutopia('256', 'GounodC/AveMaria/AveMaria.ly'),
+      licence: { id: 'PD', attribution: 'Mutopia Project, arranged by Shamim Mohamed', statedAt: 'https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=256' },
+    },
+    rights: 'Mutopia Project, arranged by Shamim Mohamed · Public domain',
+  },
+  {
+    key: 'la-rejouissance',
+    ly: { url: 'https://www.mutopiaproject.org/ftp/HandelGF/BWV351/LaRej/LaRej.ly' },
+    staff: 'Trpt',
+    composer: { name: 'Handel, George Frideric', display: 'George Frideric Handel', born: 1685, died: 1759, wikidata: 'Q7302' },
+    work: {
+      title: 'La Réjouissance (Music for the Royal Fireworks)',
+      aliases: ['Royal Fireworks', 'Music for the Royal Fireworks', 'HWV 351', 'Feuerwerksmusik', 'trumpet'],
+      catalogue: [{ system: 'HWV', number: '351' }],
+      composed: 1749,
+      genre: 'suite',
+      era: 'Baroque',
+      links: { mutopia: 'https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1864' },
+    },
+    subtitle: 'Trumpet part of an arrangement for trumpet and organ (the organ part is not included)',
+    part: TRUMPET,
+    version: {
+      kind: 'arrangement',
+      basedOn: { edition: 'an IMSLP edition (Mutopia names no edition)' },
+      credits: [
+        { name: 'Cyprien Lecourt', role: 'arranger' },
+        { name: 'Mutopia Project', role: 'encoder' },
+      ],
+      source: mutopia('1864', 'HandelGF/BWV351/LaRej/LaRej.ly'),
+      licence: { id: 'PD', attribution: 'Mutopia Project, arranged by Cyprien Lecourt', statedAt: 'https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1864' },
+    },
+    rights: 'Mutopia Project, arranged by Cyprien Lecourt · Public domain',
+  },
+  {
+    key: 'wedding-music-brown',
+    ly: { url: 'https://www.mutopiaproject.org/ftp/BrownCJ/wedding/wedding.ly' },
+    // the file's second \score is the trumpet part on its own (the others: with organ, and the flute version)
+    scores: [1],
+    composer: { name: 'Brown, Chris', display: 'Chris Brown', born: 1947, died: 2016 },
+    work: {
+      title: 'Wedding Music',
+      aliases: ['C. J. Brown', 'trumpet and organ', 'wedding', 'trumpet'],
+      composed: 2015,
+      genre: 'occasional piece',
+      era: 'Modern',
+      links: { mutopia: 'https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2044' },
+      // Mutopia takes a modern work only under a licence its copyright holder agreed to; the page says the composer
+      // gave permission, and the typesetter is the son it was written for
+      dedicated: { licence: 'CC-BY-4.0', statedAt: 'https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2044' },
+    },
+    subtitle: 'For trumpet and organ (2015): the trumpet part (the organ part is not included)',
+    part: TRUMPET,
+    version: {
+      kind: 'edition',
+      basedOn: { edition: 'the composer’s manuscript, typeset with his permission', year: 2015 },
+      credits: [
+        { name: 'Silas Brown', role: 'engraver' },
+        { name: 'Mutopia Project', role: 'encoder' },
+      ],
+      source: mutopia('2044', 'BrownCJ/wedding/wedding.ly'),
+      licence: { id: 'CC-BY-4.0', attribution: 'Chris Brown, Wedding Music; typeset by Silas Brown for the Mutopia Project', statedAt: 'https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2044' },
+    },
+    rights: 'Chris Brown · typeset by Silas Brown, Mutopia Project · CC BY 4.0',
+  },
 ]
 
 async function lyFile(book: Book): Promise<string> {
@@ -134,7 +258,7 @@ async function lyFile(book: Book): Promise<string> {
 }
 
 function personFor(info: PersonInfo, lib: Library): Person {
-  const existing = [...lib.people.values()].find((p) => p.links?.wikidata === info.wikidata || p.display === info.display)
+  const existing = [...lib.people.values()].find((p) => (info.wikidata && p.links?.wikidata === info.wikidata) || p.display === info.display)
   const person: Person = {
     ...existing,
     id: existing?.id ?? mint('p', lib),
@@ -142,7 +266,7 @@ function personFor(info: PersonInfo, lib: Library): Person {
     display: info.display,
     born: info.born,
     died: info.died,
-    links: { ...existing?.links, wikidata: info.wikidata },
+    links: { ...existing?.links, ...(info.wikidata ? { wikidata: info.wikidata } : {}) },
   }
   savePerson(person, lib)
   return person
@@ -156,10 +280,13 @@ async function main() {
     const file = await lyFile(book)
     const ly = readFileSync(file, 'utf8')
     const head = lyHeader(ly)
-    const headings = scoreHeadings(ly)
-    const scores = lilypondEvents(file)
-    if (headings.length !== scores.length) throw new Error(`${book.key}: ${headings.length} \\score blocks but LilyPond made ${scores.length}`)
-    const sections = scores.map((s, i) => ({ heading: headings[i] ?? String(i + 1), measures: measures(s) }))
+    const allHeadings = scoreHeadings(ly)
+    const all = lilypondEvents(file, book.staff)
+    if (allHeadings.length !== all.length) throw new Error(`${book.key}: ${allHeadings.length} \\score blocks but LilyPond made ${all.length}`)
+    const keep = (_: unknown, i: number) => !book.scores || book.scores.includes(i)
+    const scores = all.filter(keep)
+    const headings = allHeadings.filter(keep)
+    const sections = scores.map((s, i) => ({ heading: scores.length > 1 ? (headings[i] ?? String(i + 1)) : undefined, measures: measures(s) }))
     const composer = personFor(book.composer, lib)
     const xml = musicXml(sections, {
       title: book.work.title,
