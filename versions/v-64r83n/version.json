@@ -1,0 +1,56 @@
+{
+  "id": "v-64r83n",
+  "work": "w-k5e7tv",
+  "kind": "transcription",
+  "basedOn": {
+    "edition": "L. B. Clarke, Elkhart, 1912 (H.L.C. II 49)",
+    "year": 1912,
+    "url": "https://hdl.handle.net/1802/28663"
+  },
+  "credits": [
+    {
+      "name": "Segno",
+      "role": "transcriber"
+    }
+  ],
+  "source": {
+    "site": "segno",
+    "url": "https://github.com/davidfig/segno-library/blob/main/sources/clarke-technical-studies/clarke-technical-studies.ly",
+    "id": "clarke-technical-studies",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "Segno, transcribed from the 1912 edition",
+    "statedAt": "https://github.com/davidfig/segno-library#licence"
+  },
+  "check": {
+    "level": "spot-checked",
+    "barsAddUp": "142/142",
+    "date": "2026-12-06",
+    "notes": "Nos. 1–26 compared with the Sibley scan by eye."
+  },
+  "conversion": {
+    "method": "lilypond",
+    "tool": "LilyPond 2.26.0 (running Guile 3.0), tools/lilypond.ts",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Trumpet in B♭",
+      "instrument": "brass.trumpet",
+      "bars": 142
+    }
+  ],
+  "bars": 142,
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "bcc404b112edf822b5cd5cb5253d71fa547e9befcc3a82e5aa416c7aebfb07ba",
+      "bytes": 4584,
+      "date": "2026-12-06",
+      "note": "Converted from LilyPond"
+    }
+  ]
+}

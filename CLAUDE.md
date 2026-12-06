@@ -8,5 +8,5 @@ the catalogue `FORMAT` must match there.
 - Tools run with Node's own TypeScript (`node tools/x.ts`): erasable syntax only, `.ts` in import paths.
 - `pnpm typecheck` and `pnpm check` before finishing any change. `pnpm build` must succeed.
 - Never edit a score file in place without adding a revision; never reuse or change an ID.
-- No automated downloading from IMSLP.
+- No automated downloading from IMSLP. LilyPond books need `lilypond` on the path (`brew install lilypond`).
 - Deploy (`pnpm deploy`) after every change that passes the checks: David is the only one looking, so don't ask first.

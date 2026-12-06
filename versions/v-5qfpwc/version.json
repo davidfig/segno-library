@@ -1,0 +1,59 @@
+{
+  "id": "v-5qfpwc",
+  "work": "w-0sbq39",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "Carl Fischer, New York, 1893",
+    "year": 1893
+  },
+  "credits": [
+    {
+      "name": "Michael Firbank",
+      "role": "encoder"
+    },
+    {
+      "name": "Mutopia Project",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "mutopia",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1842",
+    "id": "1842",
+    "pinned": "https://www.mutopiaproject.org/ftp/ArbanJB/Arban_first/Arban_first.ly",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "PD",
+    "attribution": "Mutopia Project, typeset by Michael Firbank",
+    "statedAt": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1842"
+  },
+  "conversion": {
+    "method": "lilypond",
+    "tool": "LilyPond 2.26.0 (running Guile 3.0), tools/lilypond.ts",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Trumpet in B♭",
+      "instrument": "brass.trumpet",
+      "bars": 1419
+    }
+  ],
+  "bars": 1419,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "1419/1419",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "82100f6ffc15f78033b7429c632ad5601953ea789131d32d79907e107b62d549",
+      "bytes": 17144,
+      "date": "2026-12-06",
+      "note": "Converted from LilyPond"
+    }
+  ]
+}

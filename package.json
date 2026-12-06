@@ -6,6 +6,7 @@
   "license": "CC0-1.0",
   "scripts": {
     "import:openscore": "node tools/import-openscore.ts",
+    "import:lilypond": "node tools/import-lilypond.ts",
     "check": "node tools/check.ts",
     "build": "node tools/check.ts && node tools/build.ts",
     "typecheck": "tsc --noEmit",

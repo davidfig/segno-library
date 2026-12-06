@@ -1,0 +1,34 @@
+{
+  "title": "Method for the Cornet: First Studies",
+  "aliases": [
+    "Arban",
+    "Arban method",
+    "Complete Conservatory Method",
+    "Grande méthode complète pour cornet à pistons et de saxhorn",
+    "First Studies",
+    "trumpet",
+    "cornet",
+    "studies"
+  ],
+  "published": 1864,
+  "publishedSource": {
+    "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Arban",
+    "publisher": "Paris",
+    "note": "Grande méthode complète pour cornet à pistons et de saxhorn, first published in Paris in 1864. Mutopia copied the Carl Fischer edition of 1893.",
+    "checked": "2026-12-06"
+  },
+  "movements": 50,
+  "genre": "studies",
+  "era": "Romantic",
+  "links": {
+    "mutopia": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1842"
+  },
+  "id": "w-0sbq39",
+  "composers": [
+    "p-h230cv"
+  ],
+  "instrumentation": [
+    "brass.trumpet"
+  ],
+  "ensemble": "solo"
+}

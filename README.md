@@ -31,7 +31,8 @@ people/p-xxxxxx.json             composers, lyricists, editors (with death years
 works/w-xxxxxx.json              works
 versions/v-xxxxxx/version.json   a version: source, licence, credits, parts, checks, revisions
 versions/v-xxxxxx/score.mxl      its MusicXML (latest revision)
-tools/                           import, check, build
+sources/<book>/<book>.ly         books transcribed here from public-domain scans, in LilyPond
+tools/                           import, check, build (tools/ly/: the LilyPond event exporter)
 site/index.html                  the page at library.segno.band
 ```
 
@@ -47,6 +48,8 @@ the source (fingerings, bowings, a simplified passage, a transposition) is a new
 pnpm install
 pnpm import:openscore          # import OpenScore String Quartets (CC0), pinned to the latest commit
 node tools/exercises.ts        # write Segno's own practice exercises (CC0) into the library
+pnpm import:lilypond [key]     # import the LilyPond books (Mutopia, sources/); needs LilyPond (brew install lilypond)
+node tools/lilypond.ts x.ly [out.musicxml]   # convert one LilyPond file and check it note for note
 pnpm check                     # check every record; lists held versions and bars that don't add up
 pnpm build                     # check, then write dist/: catalogue.json, catalogue.meta.json, files/<sha256>.mxl
 pnpm dev                       # build and serve dist/ on http://localhost:5250
@@ -55,6 +58,15 @@ pnpm deploy                    # build and publish to library.segno.band (Cloudf
 
 To try a local build in Segno, run in Segno's browser console:
 `localStorage.setItem('segno.libraryUrl', 'http://localhost:5250')`, then reload (remove it to go back).
+
+## LilyPond → MusicXML
+
+LilyPond reads the file itself (so `\transpose`, `\relative`, variables and repeats come out as LilyPond means
+them); [`tools/ly/segno-events.ly`](tools/ly/segno-events.ly) writes every event it hears, and
+[`tools/lilypond.ts`](tools/lilypond.ts) turns those into MusicXML, one numbered section per `\score`. The result is
+then read back and compared with LilyPond's events note for note (pitch, onset, length); an import stops on any
+difference. It handles one staff with one voice (studies, solos, parts), with chords, ties, slurs, tuplets, grace
+notes, repeats and endings, dynamics and hairpins, articulations, fingerings, text and tempo marks.
 
 ## Checks
 
@@ -71,7 +83,8 @@ To try a local build in Segno, run in Segno's browser console:
 | [OpenScore String Quartets](https://github.com/OpenScore/StringQuartets) (CC0) | Imported: 196 scores with MusicXML in the repo, 195 published. Amy Beach's Op. 89 is held: first published in 1994, so it's under US copyright. One score has no .mxl yet. |
 | Segno exercises (CC0, [`tools/exercises.ts`](tools/exercises.ts)) | 4 for B♭ trumpet: Long Tones, Lip Slurs, Major Scales, Tonguing. Written pitch, valve fingerings above the first notes. |
 | [OpenScore Lieder](https://github.com/OpenScore/Lieder) (CC0) | Next for singers. |
-| [Mutopia](https://www.mutopiaproject.org/) (PD, CC BY, CC BY-SA) | Planned; needs a LilyPond → MusicXML path. |
+| [Mutopia](https://www.mutopiaproject.org/) (PD, CC BY, CC BY-SA) | Arban, *Method for the Cornet: First Studies* (50 studies, PD). More books are a line each in `BOOKS` in [`tools/import-lilypond.ts`](tools/import-lilypond.ts). |
+| Transcribed here from scans (CC0, `sources/`) | Clarke, *Technical Studies for the Cornet* (1912, from the [Sibley Music Library scan](https://hdl.handle.net/1802/28663)): First Study and Etude I (Nos. 1–26) of 200 so far. |
 | Born-digital PDFs from IMSLP and Wikimedia Commons | Planned, by hand, through Segno's PDF reader. No automated downloading from IMSLP. |
 
 ## Contributing
