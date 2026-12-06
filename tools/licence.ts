@@ -55,6 +55,7 @@ export function publicDomain(work: Work, authors: Person[], year = new Date().ge
   const lastDeath = year - LIFE_PLUS - 1 // died this year or earlier
   const lastPublished = year - US_YEARS - 1 // published this year or earlier
   if (!authors.length) return { ok: false, reason: 'no composer recorded' }
+  if (work.dedicated) return { ok: true, basis: `dedicated to the public domain (${work.dedicated.licence}) by its authors` }
   for (const p of authors) {
     if (p.died === null) return { ok: false, reason: `${p.display} is alive` }
     if (p.died === undefined) return { ok: false, reason: `${p.display}: death year unknown` }

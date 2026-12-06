@@ -1,0 +1,50 @@
+{
+  "id": "v-9jwrs7",
+  "work": "w-d8e6wy",
+  "kind": "edition",
+  "credits": [
+    {
+      "name": "Segno",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "segno",
+    "url": "https://github.com/davidfig/segno-library/blob/main/tools/exercises.ts",
+    "id": "trumpet-long-tones",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "Segno exercises",
+    "statedAt": "https://github.com/davidfig/segno-library#licence"
+  },
+  "conversion": {
+    "method": "generated",
+    "tool": "tools/exercises.ts",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Trumpet in B♭",
+      "instrument": "brass.trumpet",
+      "bars": 28
+    }
+  ],
+  "bars": 28,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "28/28",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "4473f1fb7b4f7aefda947da389bb32af62949c26e83fcbbc2393e994b5e6cbef",
+      "bytes": 1709,
+      "date": "2026-12-06",
+      "note": "Written"
+    }
+  ]
+}

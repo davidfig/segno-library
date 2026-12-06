@@ -1,0 +1,50 @@
+{
+  "id": "v-ewnp32",
+  "work": "w-gdcmya",
+  "kind": "edition",
+  "credits": [
+    {
+      "name": "Segno",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "segno",
+    "url": "https://github.com/davidfig/segno-library/blob/main/tools/exercises.ts",
+    "id": "trumpet-lip-slurs",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "Segno exercises",
+    "statedAt": "https://github.com/davidfig/segno-library#licence"
+  },
+  "conversion": {
+    "method": "generated",
+    "tool": "tools/exercises.ts",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Trumpet in B♭",
+      "instrument": "brass.trumpet",
+      "bars": 24
+    }
+  ],
+  "bars": 24,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "24/24",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "c5feabbd30e397d6ac5f46c8ee1d2f98931d698d94b19b9602ed8d23f421897c",
+      "bytes": 1871,
+      "date": "2026-12-06",
+      "note": "Written"
+    }
+  ]
+}

@@ -55,6 +55,11 @@ export interface Work {
   era?: string
   genre?: string
   links?: { wikidata?: string; imslp?: string; mutopia?: string }
+  /**
+   * The music itself put in the public domain by its authors (CC0), not by age: new exercises, a living composer's
+   * dedication. Then the age test doesn't apply. `statedAt` is where they said so.
+   */
+  dedicated?: { licence: 'CC0-1.0'; statedAt: string }
   /** Set when this work turned out to be the same as another. */
   mergedInto?: WorkId
 }
@@ -128,7 +133,7 @@ export interface Version {
     statedAt: string
   }
   /** How the MusicXML was made. */
-  conversion: { method: 'musicxml' | 'musescore-export' | 'glyph-reader' | 'lilypond' | 'ai-from-scan' | 'hand-entered'; tool?: string; date: string }
+  conversion: { method: 'musicxml' | 'musescore-export' | 'glyph-reader' | 'lilypond' | 'ai-from-scan' | 'hand-entered' | 'generated'; tool?: string; date: string }
   parts: Part[]
   bars: number
   pages?: number

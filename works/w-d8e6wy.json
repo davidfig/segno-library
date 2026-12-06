@@ -1,0 +1,24 @@
+{
+  "id": "w-d8e6wy",
+  "composers": [
+    "p-c7vyr6"
+  ],
+  "title": "Long Tones",
+  "aliases": [
+    "long notes",
+    "warm-up",
+    "warm up",
+    "trumpet",
+    "beginner"
+  ],
+  "composed": 2026,
+  "instrumentation": [
+    "brass.trumpet"
+  ],
+  "ensemble": "solo",
+  "genre": "exercise",
+  "dedicated": {
+    "licence": "CC0-1.0",
+    "statedAt": "https://github.com/davidfig/segno-library#licence"
+  }
+}

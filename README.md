@@ -17,7 +17,8 @@ A version is accepted only if:
 2. **The music is public domain in both the US and life+70 countries:** first published at least 96 years ago (1930
    or earlier, in 2026), and every composer and lyricist died at least 71 years ago (1955 or earlier, in 2026). The
    rule moves forward every 1 January. A version whose work has no publication year passes only if every author died
-   by the US cut-off; otherwise it's held until someone records the year.
+   by the US cut-off; otherwise it's held until someone records the year. A new work its authors dedicated to the
+   public domain (CC0, `dedicated` on the work) passes without the age test.
 3. **The edition it copies is free too.** A copy of a modern urtext (Henle, Bärenreiter) isn't, even when the composer
    died centuries ago. `basedOn` names the edition.
 
@@ -45,6 +46,7 @@ the source (fingerings, bowings, a simplified passage, a transposition) is a new
 ```bash
 pnpm install
 pnpm import:openscore          # import OpenScore String Quartets (CC0), pinned to the latest commit
+node tools/exercises.ts        # write Segno's own practice exercises (CC0) into the library
 pnpm check                     # check every record; lists held versions and bars that don't add up
 pnpm build                     # check, then write dist/: catalogue.json, catalogue.meta.json, files/<sha256>.mxl
 pnpm dev                       # build and serve dist/ on http://localhost:5250
@@ -67,6 +69,7 @@ To try a local build in Segno, run in Segno's browser console:
 | Source | Status |
 |---|---|
 | [OpenScore String Quartets](https://github.com/OpenScore/StringQuartets) (CC0) | Imported: 196 scores with MusicXML in the repo, 195 published. Amy Beach's Op. 89 is held: first published in 1994, so it's under US copyright. One score has no .mxl yet. |
+| Segno exercises (CC0, [`tools/exercises.ts`](tools/exercises.ts)) | 4 for B♭ trumpet: Long Tones, Lip Slurs, Major Scales, Tonguing. Written pitch, valve fingerings above the first notes. |
 | [OpenScore Lieder](https://github.com/OpenScore/Lieder) (CC0) | Next for singers. |
 | [Mutopia](https://www.mutopiaproject.org/) (PD, CC BY, CC BY-SA) | Planned; needs a LilyPond → MusicXML path. |
 | Born-digital PDFs from IMSLP and Wikimedia Commons | Planned, by hand, through Segno's PDF reader. No automated downloading from IMSLP. |

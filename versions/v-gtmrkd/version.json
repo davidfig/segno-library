@@ -1,0 +1,57 @@
+{
+  "id": "v-gtmrkd",
+  "work": "w-pdjnwh",
+  "kind": "edition",
+  "credits": [
+    {
+      "name": "Segno",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "segno",
+    "url": "https://github.com/davidfig/segno-library/blob/main/tools/exercises.ts",
+    "id": "trumpet-tonguing",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "Segno exercises",
+    "statedAt": "https://github.com/davidfig/segno-library#licence"
+  },
+  "conversion": {
+    "method": "generated",
+    "tool": "tools/exercises.ts",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Trumpet in B♭",
+      "instrument": "brass.trumpet",
+      "bars": 17
+    }
+  ],
+  "bars": 17,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "17/17",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "97a8f487ff8dc66d04cb0c164f64ff19e05c5baf5c71d213a41745d8e4f27c87",
+      "bytes": 1792,
+      "date": "2026-12-06",
+      "note": "Written"
+    },
+    {
+      "rev": 2,
+      "sha256": "5befe52faba1256597b8df30822b13bcd48df4a76bd45cc0faa16df74640200b",
+      "bytes": 1870,
+      "date": "2026-12-06",
+      "note": "Exercise changed"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "v-e5qaes",
+  "work": "w-nn2qdw",
+  "kind": "edition",
+  "credits": [
+    {
+      "name": "Segno",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "segno",
+    "url": "https://github.com/davidfig/segno-library/blob/main/tools/exercises.ts",
+    "id": "trumpet-major-scales",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "Segno exercises",
+    "statedAt": "https://github.com/davidfig/segno-library#licence"
+  },
+  "conversion": {
+    "method": "generated",
+    "tool": "tools/exercises.ts",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Trumpet in B♭",
+      "instrument": "brass.trumpet",
+      "bars": 20
+    }
+  ],
+  "bars": 20,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "20/20",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "79a357039e539f3440c932f6e90c602d00fe79f44b2f0cf9828bddfd950cc7bd",
+      "bytes": 1929,
+      "date": "2026-12-06",
+      "note": "Written"
+    }
+  ]
+}
