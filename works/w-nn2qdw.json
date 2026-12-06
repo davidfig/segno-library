@@ -1,0 +1,28 @@
+{
+  "id": "w-nn2qdw",
+  "composers": [
+    "p-c7vyr6"
+  ],
+  "title": "Major Scales",
+  "aliases": [
+    "scales",
+    "warm-up",
+    "trumpet",
+    "beginner",
+    "C major",
+    "F major",
+    "G major",
+    "B♭ major",
+    "D major"
+  ],
+  "composed": 2026,
+  "instrumentation": [
+    "brass.trumpet"
+  ],
+  "ensemble": "solo",
+  "genre": "exercise",
+  "dedicated": {
+    "licence": "CC0-1.0",
+    "statedAt": "https://github.com/davidfig/segno-library#licence"
+  }
+}

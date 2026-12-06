@@ -1,0 +1,25 @@
+{
+  "id": "w-gdcmya",
+  "composers": [
+    "p-c7vyr6"
+  ],
+  "title": "Lip Slurs",
+  "aliases": [
+    "flexibility",
+    "harmonics",
+    "warm-up",
+    "warm up",
+    "trumpet",
+    "beginner"
+  ],
+  "composed": 2026,
+  "instrumentation": [
+    "brass.trumpet"
+  ],
+  "ensemble": "solo",
+  "genre": "exercise",
+  "dedicated": {
+    "licence": "CC0-1.0",
+    "statedAt": "https://github.com/davidfig/segno-library#licence"
+  }
+}
