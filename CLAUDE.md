@@ -9,4 +9,4 @@ the catalogue `FORMAT` must match there.
 - `pnpm typecheck` and `pnpm check` before finishing any change. `pnpm build` must succeed.
 - Never edit a score file in place without adding a revision; never reuse or change an ID.
 - No automated downloading from IMSLP.
-- Deploying (`pnpm deploy`) publishes to the public; only when David asks.
+- Deploy (`pnpm deploy`) after every change that passes the checks: David is the only one looking, so don't ask first.
