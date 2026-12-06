@@ -36,7 +36,14 @@
   "check": {
     "level": "auto",
     "barsAddUp": "17/17",
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 2,
+      "verdict": "pass",
+      "notes": "C D E F G F E D C in quarters then eighths, fingerings right, beams in half bars, breaths between notes, final whole-note C."
+    }
   },
   "revisions": [
     {

@@ -36,7 +36,14 @@
   "check": {
     "level": "auto",
     "barsAddUp": "28/28",
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 2,
+      "verdict": "pass",
+      "notes": "Read the page against the valve numbers: Down from G (G F♯ F E E♭ D C♯ C) and Up from G (G A♭ A B♭ B C) all match. Revision 1 drew no accidentals at all (the generator wrote no <accidental>); fixed in revision 2."
+    }
   },
   "revisions": [
     {
@@ -45,6 +52,13 @@
       "bytes": 1709,
       "date": "2026-12-06",
       "note": "Written"
+    },
+    {
+      "rev": 2,
+      "sha256": "7427ea0c7b922b71b03be868afa7a790c9e09c73555105857112be803e7608ef",
+      "bytes": 1733,
+      "date": "2026-12-06",
+      "note": "Exercise changed"
     }
   ]
 }

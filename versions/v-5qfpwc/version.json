@@ -45,7 +45,14 @@
   "check": {
     "level": "auto",
     "barsAddUp": "1419/1419",
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 2,
+      "verdict": "pass",
+      "notes": "All 27 engraved pages compared with Mutopia's 15-page PDF (revision 1, by a review subagent); revision 2 restores the valve numbers' dashed lines in studies 7 and 8, checked again on the page. Keys, clefs, time signatures, study headings, tu marks, valve numbers, articulations, ties, the fermata and D.C. in study 50, and the unusual spellings (C♭, E♯, F♭ in studies 10 and 46) all match. Minor, engraving only: in studies 9–10 the key changes sit at the start of the bar rather than after the rest; a few courtesy accidentals are dropped (study 11 bar 8, 14 bar 8, 10 bar 50, 50 bar 9); C is shown as 4/4."
+    }
   },
   "revisions": [
     {
@@ -54,6 +61,13 @@
       "bytes": 17144,
       "date": "2026-12-06",
       "note": "Converted from LilyPond"
+    },
+    {
+      "rev": 2,
+      "sha256": "6d229f35a56ca0063606210af48301cd5c70bcbb5ac2e3e1e237e71b95a86881",
+      "bytes": 17174,
+      "date": "2026-12-06",
+      "note": "Valve numbers keep their dashed lines (studies 7 and 8), found by the AI review"
     }
   ]
 }

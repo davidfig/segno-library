@@ -185,6 +185,7 @@ async function main() {
           ? { exceptions: facts.check.off.map((o) => ({ part: o.part, bar: o.bar, note: `${o.got} of ${o.want} quarters` })) }
           : {}),
         date: today,
+        ...(existing?.check.review ? { review: existing.check.review } : {}),
       },
       revisions,
     }

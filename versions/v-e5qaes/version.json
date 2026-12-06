@@ -36,7 +36,14 @@
   "check": {
     "level": "auto",
     "barsAddUp": "20/20",
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "pass",
+      "notes": "All five scales (C, F, G, B♭, D) read up and down, every fingering checked; key signatures right; each scale ends on a half note and a breath."
+    }
   },
   "revisions": [
     {

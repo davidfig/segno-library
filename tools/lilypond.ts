@@ -114,6 +114,8 @@ interface LyNote {
   tuplet?: 'start' | 'stop' | 'both'
   breath?: boolean
   dashes?: 'start' | 'stop'
+  /** What a line of dashes starts with: a valve number or words ("or 3"). */
+  dashText?: string
   beam?: string[]
 }
 
@@ -274,8 +276,8 @@ export function measures(score: LyScore): LyMeasure[] {
           if (e.fields[0] === '-1') {
             pendingSpanText = e.fields.slice(1).join(' ').trim()
             first.dashes = 'start'
-            if (pendingSpanText && VALVES.test(pendingSpanText)) first.fingering ??= { text: pendingSpanText.replace(/\s+/g, ''), dir: -1 }
-            else if (pendingSpanText) first.texts.push({ text: pendingSpanText, dir: -1 })
+            // the text and its line go in one direction: Verovio draws dashes only after words (valve numbers too)
+            first.dashText = VALVES.test(pendingSpanText) ? pendingSpanText.replace(/\s+/g, '') : pendingSpanText
           } else first.dashes = 'stop'
           break
       }
@@ -478,7 +480,12 @@ export function musicXml(sections: Section[], meta: ScoreMeta, today = new Date(
         }
         if (n.wedges.includes('stop')) x.push(`<direction placement="below"><direction-type><wedge type="stop"/></direction-type></direction>`)
         for (const w of n.wedges.filter((w) => w !== 'stop')) x.push(`<direction placement="below"><direction-type><wedge type="${w}"/></direction-type></direction>`)
-        if (n.dashes) x.push(`<direction placement="below"><direction-type><dashes type="${n.dashes}"/></direction-type></direction>`)
+        if (n.dashes) {
+          const valves = !!n.dashText && /^[0-3]+$/.test(n.dashText)
+          const style = valves ? ' font-style="normal" font-weight="bold"' : ''
+          const words = n.dashText ? `<direction-type><words${style}>${esc(n.dashText)}</words></direction-type>` : ''
+          x.push(`<direction placement="below">${words}<direction-type><dashes type="${n.dashes}" number="1"/></direction-type></direction>`)
+        }
         const pitches = n.pitch ?? [null]
         for (const [k, p] of pitches.entries()) {
           const e: string[] = ['<note>']

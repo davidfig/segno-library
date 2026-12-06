@@ -5,10 +5,12 @@
  *
  * Errors (exit 1): broken records, references to missing people or works, a score whose hash doesn't match its last
  * revision. Held (listed, left out of the catalogue): versions whose licence isn't accepted or whose music isn't yet
- * public domain in both the US and life+70 countries. Notes: bars that don't add up, for a reviewer.
+ * public domain in both the US and life+70 countries. Notes: bars that don't add up, and the AI review's progress and
+ * the problems it found, for a reviewer.
  */
 import { existsSync, readFileSync } from 'node:fs'
 import { licenceProblems, publicDomain } from './licence.ts'
+import { reviewStatus } from './review.ts'
 import type { Person, Version } from './model.ts'
 import { load, path, sha256, type Library } from './store.ts'
 
@@ -81,6 +83,9 @@ if (import.meta.main) {
       console.log(`\nBars that don't add up (${unclean.length} versions, for review):`)
       for (const v of unclean) console.log(`  ${v.id} ${lib.works.get(v.work)?.title}: ${v.check.barsAddUp}`)
     }
+    const { unreviewed, issues } = reviewStatus(lib)
+    console.log(`\nAI review (tools/review.ts): ${lib.versions.size - unreviewed.length}/${lib.versions.size} versions reviewed at their current revision`)
+    for (const v of issues) console.log(`  issues: ${v.id} ${lib.works.get(v.work)?.title}: ${v.check.review!.issues!.join('; ')}`)
   }
   if (errors.length) {
     console.log('\nErrors:')

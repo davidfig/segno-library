@@ -36,7 +36,14 @@
   "check": {
     "level": "auto",
     "barsAddUp": "24/24",
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 2,
+      "verdict": "pass",
+      "notes": "Each slur pair and three-note slur checked against its valve combination (0, 2, 1, 12, 23, 13, 123): every partial is right for the fingering. Revision 1 drew no accidentals; fixed in revision 2, spelled B♭, A♭, E♭, F♯, C♯."
+    }
   },
   "revisions": [
     {
@@ -45,6 +52,13 @@
       "bytes": 1871,
       "date": "2026-12-06",
       "note": "Written"
+    },
+    {
+      "rev": 2,
+      "sha256": "186f069af110395f01ad1e5f36f194bef73f33953a645fb1d2ca98e159468e8c",
+      "bytes": 1926,
+      "date": "2026-12-06",
+      "note": "Exercise changed"
     }
   ]
 }

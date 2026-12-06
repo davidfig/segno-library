@@ -51,6 +51,8 @@ node tools/exercises.ts        # write Segno's own practice exercises (CC0) into
 pnpm import:lilypond [key]     # import the LilyPond books (Mutopia, sources/); needs LilyPond (brew install lilypond)
 node tools/lilypond.ts x.ly [out.musicxml]   # convert one LilyPond file and check it note for note
 pnpm check                     # check every record; lists held versions and bars that don't add up
+node tools/review.ts packet <version> [--source x.pdf --pages 3-10]   # get a score ready for the AI review
+node tools/review.ts record <version> pass|issues "<notes>" [--issue "…"]   # record the verdict
 pnpm build                     # check, then write dist/: catalogue.json, catalogue.meta.json, files/<sha256>.mxl
 pnpm dev                       # build and serve dist/ on http://localhost:5250
 pnpm deploy                    # build and publish to library.segno.band (Cloudflare)
@@ -73,6 +75,14 @@ notes, repeats and endings, dynamics and hairpins, articulations, fingerings, te
 - **Bar lengths:** every bar must add up to its time signature. Short bars are fine at a pickup, beside a repeat, an
   ending or a double bar, and in pairs that make one whole bar; overfull bars never are. Bars that fail are listed in
   `check.exceptions` for a reviewer.
+- **AI review:** a reader (a Claude session) looks over every imported score the way a musician would, because the
+  machine checks only catch what can be counted. `tools/review.ts packet` engraves the score with Verovio, as Segno
+  shows it, next to the source's pages where there are any, and lists what to look at first: notes outside the
+  instrument's range, unusual spellings, big leaps, ties between different notes, empty bars, key, time and clef
+  changes, and the title and composer as the file has them. The reader compares the pages and records `pass` or
+  `issues` (with each problem and where it is) in `check.review`, for that revision only: a new revision needs a new
+  review. Problems are fixed in the source or the importer, never excused in the review. `pnpm check` shows how many
+  versions are reviewed and lists any issues. The first reviews found that the exercises drew no accidentals.
 - **Check levels:** `auto` (machine checks only), `spot-checked` (someone compared some systems with the source),
   `proofread` (every bar). Segno shows the level.
 

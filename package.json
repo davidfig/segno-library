@@ -18,6 +18,7 @@
     "@types/node": "^26.6.11",
     "@xmldom/xmldom": "^0.9.12",
     "typescript": "^7.0.2",
+    "verovio": "6.4.1",
     "wrangler": "^4.171.0"
   },
   "pnpm": {

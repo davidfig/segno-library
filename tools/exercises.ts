@@ -34,8 +34,9 @@ interface Note {
 
 type Bar = Note[]
 
-const SHARP_NAMES = ['C', 'C', 'D', 'D', 'E', 'F', 'F', 'G', 'G', 'A', 'A', 'B']
-const SHARP_ALTER = [0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1, 0]
+/** In C and the sharp keys: the names trumpet players read (C♯, E♭, F♯, A♭, B♭). */
+const SHARP_NAMES = ['C', 'C', 'D', 'E', 'E', 'F', 'F', 'G', 'A', 'A', 'B', 'B']
+const SHARP_ALTER = [0, 1, 0, -1, 0, 0, 1, 0, -1, 0, -1, 0]
 const FLAT_NAMES = ['C', 'D', 'D', 'E', 'E', 'F', 'G', 'G', 'A', 'A', 'B', 'B']
 const FLAT_ALTER = [0, -1, 0, -1, 0, 0, -1, 0, -1, 0, -1, 0]
 
@@ -50,7 +51,22 @@ const TYPES: [number, string, boolean][] = [
   [4, 'whole', false], [3, 'half', true], [2, 'half', false], [1.5, 'quarter', true], [1, 'quarter', false], [0.5, 'eighth', false],
 ]
 
-function noteXml(n: Note, flats: boolean): string {
+const SHARP_ORDER = 'FCGDAEB'
+
+/** A key's alteration for each step. */
+function keyAlters(fifths: number): Record<string, number> {
+  const alters: Record<string, number> = { C: 0, D: 0, E: 0, F: 0, G: 0, A: 0, B: 0 }
+  for (let i = 0; i < Math.abs(fifths); i++) alters[fifths > 0 ? SHARP_ORDER[i]! : SHARP_ORDER[6 - i]!] = Math.sign(fifths)
+  return alters
+}
+
+const ACCIDENTALS: Record<number, string> = { [-1]: 'flat', 0: 'natural', 1: 'sharp' }
+
+/**
+ * `shown` holds what each step and octave reads as so far in the bar (the key, then any accidental), so a note gets an
+ * accidental only when it differs.
+ */
+function noteXml(n: Note, flats: boolean, shown: Map<string, number>, key: Record<string, number>): string {
   const [, type, dot] = TYPES.find(([q]) => q === n.quarters) ?? (() => { throw new Error(`no note type for ${n.quarters} quarters`) })()
   const duration = n.quarters * DIVISIONS
   const parts: string[] = []
@@ -65,6 +81,11 @@ function noteXml(n: Note, flats: boolean): string {
     parts.push(`<pitch><step>${step}</step>${alter ? `<alter>${alter}</alter>` : ''}<octave>${octave}</octave></pitch>`)
     parts.push(`<duration>${duration}</duration>`, `<type>${type}</type>`)
     if (dot) parts.push('<dot/>')
+    const was = shown.get(`${step}${octave}`) ?? key[step!]!
+    if (alter !== was) {
+      parts.push(`<accidental>${ACCIDENTALS[alter!]}</accidental>`)
+      shown.set(`${step}${octave}`, alter!)
+    }
     if (n.beam) parts.push(`<beam number="1">${n.beam}</beam>`)
     const notations: string[] = []
     if (n.slur) notations.push(`<slur type="${n.slur}" number="1"/>`)
@@ -129,8 +150,10 @@ function scoreXml(ex: Exercise): string {
     const dyn = bar.notes[0]?.dynamic
     if (dyn) directions.push(`<direction placement="below"><direction-type><dynamics><${dyn}/></dynamics></direction-type></direction>`)
     const last = i === ex.bars.length - 1 ? '<barline location="right"><bar-style>light-heavy</bar-style></barline>' : ''
+    const shown = new Map<string, number>()
+    const key = keyAlters(fifths)
     return `<measure number="${i + 1}">${attrs.length ? `<attributes>${attrs.join('')}</attributes>` : ''}${directions.join('')}${beams(bar.notes)
-      .map((n) => noteXml(n, flats || (bar.fifths ?? fifths) < 0))
+      .map((n) => noteXml(n, flats, shown, key))
       .join('')}${last}</measure>`
   })
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -307,7 +330,12 @@ function main() {
       conversion: { method: 'generated', tool: 'tools/exercises.ts', date: existing?.conversion.date ?? today },
       parts: facts.parts,
       bars: facts.bars,
-      check: { level: 'auto', barsAddUp: `${facts.check.addUp}/${facts.check.total}`, date: today },
+      check: {
+        level: 'auto',
+        barsAddUp: `${facts.check.addUp}/${facts.check.total}`,
+        date: today,
+        ...(existing?.check.review ? { review: existing.check.review } : {}),
+      },
       revisions,
     }
     saveVersion(version, lib)

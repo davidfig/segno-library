@@ -146,6 +146,8 @@ export interface Version {
     by?: string
     date: string
     notes?: string
+    /** A reader's verdict on one revision (tools/review.ts): what was looked at, and any problems found. */
+    review?: { by: string; date: string; rev: number; verdict: 'pass' | 'issues'; notes: string; issues?: string[] }
   }
   /** Oldest first; the last one is what's served. */
   revisions: Revision[]

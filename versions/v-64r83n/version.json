@@ -25,10 +25,17 @@
     "statedAt": "https://github.com/davidfig/segno-library#licence"
   },
   "check": {
-    "level": "spot-checked",
+    "level": "proofread",
     "barsAddUp": "142/142",
     "date": "2026-12-06",
-    "notes": "Nos. 1–26 compared with the Sibley scan by eye."
+    "notes": "Nos. 1–26 compared bar by bar with the Sibley scan.",
+    "review": {
+      "by": "Claude (claude-opus-5-5), AI review",
+      "date": "2026-12-06",
+      "rev": 1,
+      "verdict": "pass",
+      "notes": "Every bar of Nos. 1–25 and Etude I (No. 26) compared with the 1912 Sibley scan: notes, accidentals, slurs, hairpins, pp, repeats, final notes and fermatas all match. Differences are engraving only: the scan restates 3/4 at each exercise and prints no courtesy naturals in the etude; the tempo mark is shortened from 'from ♩=160 to ♩.=112'."
+    }
   },
   "conversion": {
     "method": "lilypond",

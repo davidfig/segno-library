@@ -115,7 +115,7 @@ const BOOKS: Book[] = [
         retrieved: today,
       },
       licence: { id: 'CC0-1.0', attribution: 'Segno, transcribed from the 1912 edition', statedAt: `${REPO}#licence` },
-      check: { level: 'spot-checked', notes: 'Nos. 1–26 compared with the Sibley scan by eye.' },
+      check: { level: 'proofread', notes: 'Nos. 1–26 compared bar by bar with the Sibley scan.' },
     },
     rights: 'Transcribed by Segno from the 1912 edition · CC0 1.0',
   },
@@ -209,6 +209,7 @@ async function main() {
           : {}),
         date: today,
         ...(book.version.check?.notes ? { notes: book.version.check.notes } : {}),
+        ...(existing?.check.review ? { review: existing.check.review } : {}),
       },
       revisions,
     }

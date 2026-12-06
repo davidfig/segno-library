@@ -10,3 +10,5 @@ the catalogue `FORMAT` must match there.
 - Never edit a score file in place without adding a revision; never reuse or change an ID.
 - No automated downloading from IMSLP. LilyPond books need `lilypond` on the path (`brew install lilypond`).
 - Deploy (`pnpm deploy`) after every change that passes the checks: David is the only one looking, so don't ask first.
+- Every imported or changed score gets an AI review (`node tools/review.ts packet <version>`, read every page, then
+  `record`): see README "Checks". Fix what it finds in the source or importer (a new revision), then review again.
