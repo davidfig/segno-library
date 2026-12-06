@@ -1,0 +1,23 @@
+{
+  "id": "w-sh0f2z",
+  "composers": [
+    "p-48srnz"
+  ],
+  "title": "String Quartet No. 16 in F major, Op. 135",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "135"
+    }
+  ],
+  "key": "F major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

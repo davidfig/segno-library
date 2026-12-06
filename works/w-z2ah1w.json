@@ -1,0 +1,22 @@
+{
+  "id": "w-z2ah1w",
+  "composers": [
+    "p-xzzbm1"
+  ],
+  "title": "String Quartet No. 1, Op. 4 No. 1",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "4 No. 1"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

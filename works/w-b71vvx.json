@@ -1,0 +1,23 @@
+{
+  "id": "w-b71vvx",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet No. 9 in A major, K.169",
+  "catalogue": [
+    {
+      "system": "K",
+      "number": "169"
+    }
+  ],
+  "key": "A major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

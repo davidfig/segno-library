@@ -1,0 +1,22 @@
+{
+  "id": "w-wecs7b",
+  "composers": [
+    "p-nxn45g"
+  ],
+  "title": "String Quartet No. 3, Op. 19",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "19"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

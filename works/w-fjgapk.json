@@ -1,0 +1,27 @@
+{
+  "id": "w-fjgapk",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in D minor, Hob.III:22, Op. 9 No. 4",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "9 No. 4"
+    },
+    {
+      "system": "Hob",
+      "number": "III:22"
+    }
+  ],
+  "key": "D minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

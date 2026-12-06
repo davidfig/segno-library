@@ -1,0 +1,23 @@
+{
+  "id": "w-wykrt5",
+  "composers": [
+    "p-48srnz"
+  ],
+  "title": "Grosse Fuge in B-flat major, Op. 133",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "133"
+    }
+  ],
+  "key": "B♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 1,
+  "genre": "string quartet"
+}

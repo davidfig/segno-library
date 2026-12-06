@@ -1,0 +1,73 @@
+{
+  "id": "v-9h9h3g",
+  "work": "w-9qa2e2",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #64141",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/64141"
+  },
+  "credits": [
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/7070781",
+    "id": "7070781",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Mozart%2C_Wolfgang_Amadeus/String_Quartet_No.18_in_A_major%2C_K.464_(Op._10%2C_No._5)/sq7070781.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 3.6.2",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 104
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 104
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 104
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 104
+    }
+  ],
+  "bars": 104,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "416/416",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "40deb66d70b8fc68cbaf9159f44e4290104f500a19fc08cf14d4eac6d516d80e",
+      "bytes": 21934,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

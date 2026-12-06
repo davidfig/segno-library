@@ -1,0 +1,27 @@
+{
+  "id": "w-xvn73z",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in G major, Hob.III:66, Op. 64, No. 4",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "64 No. 4"
+    },
+    {
+      "system": "Hob",
+      "number": "III:66"
+    }
+  ],
+  "key": "G major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

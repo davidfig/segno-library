@@ -1,0 +1,22 @@
+{
+  "id": "w-7stgb9",
+  "composers": [
+    "p-0cmttr"
+  ],
+  "title": "String Quartet No. 5, Op. 121",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "121"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

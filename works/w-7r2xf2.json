@@ -1,0 +1,22 @@
+{
+  "id": "w-7r2xf2",
+  "composers": [
+    "p-2tv9wa"
+  ],
+  "title": "String Quartet No. 9, Op. 34",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "34"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

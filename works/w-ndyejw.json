@@ -1,0 +1,22 @@
+{
+  "id": "w-ndyejw",
+  "composers": [
+    "p-7vrmbr"
+  ],
+  "title": "String Quartet, Op. 121",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "121"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 3,
+  "genre": "string quartet"
+}

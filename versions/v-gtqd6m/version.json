@@ -1,0 +1,77 @@
+{
+  "id": "v-gtqd6m",
+  "work": "w-0k5g6x",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #28081",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/28081"
+  },
+  "credits": [
+    {
+      "name": "olumakinde@acm.org",
+      "role": "encoder"
+    },
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/22641487",
+    "id": "22641487",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Haydn%2C_Joseph/String_Quartet_in_D_major%2C_Hob.III79%2C_Op.76_No.5/sq22641487.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets, transcribed by olumakinde@acm.org",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 4.5.0",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 551
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 551
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 551
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 551
+    }
+  ],
+  "bars": 551,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "2204/2204",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "a8590e98f83fed77b4de9c343768ca4644d0dd4ebc46e48739529eb3984d5639",
+      "bytes": 171770,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

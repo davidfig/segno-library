@@ -1,0 +1,23 @@
+{
+  "id": "w-avrvx2",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet No. 23 in F major, K.590",
+  "catalogue": [
+    {
+      "system": "K",
+      "number": "590"
+    }
+  ],
+  "key": "F major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

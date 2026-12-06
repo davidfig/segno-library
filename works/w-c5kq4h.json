@@ -1,0 +1,22 @@
+{
+  "id": "w-c5kq4h",
+  "composers": [
+    "p-w9tv7d"
+  ],
+  "title": "String Quartet, Op. 3",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "3"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 2,
+  "genre": "string quartet"
+}

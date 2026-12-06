@@ -1,0 +1,23 @@
+{
+  "id": "w-xt9pym",
+  "composers": [
+    "p-92g4d7"
+  ],
+  "title": "String Quartet No. 28 in E-flat major, Op. 54",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "54"
+    }
+  ],
+  "key": "E♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

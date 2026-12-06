@@ -1,0 +1,77 @@
+{
+  "id": "v-9mt7vr",
+  "work": "w-xt9pym",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #327286",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/327286"
+  },
+  "credits": [
+    {
+      "name": "ashmoggs",
+      "role": "encoder"
+    },
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/34642727",
+    "id": "34642727",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Onslow%2C_George/String_Quartet_No.28_in_E-flat_major%2C_Op.54/sq34642727.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets, transcribed by ashmoggs",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 4.7.4",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 780
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 780
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 780
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 780
+    }
+  ],
+  "bars": 780,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "3120/3120",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "6c03648de19fe27523a0896c1d9a45af53765819d4a89ac19b1e90ba264bbc8b",
+      "bytes": 226505,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

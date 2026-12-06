@@ -1,0 +1,23 @@
+{
+  "id": "w-73f94h",
+  "composers": [
+    "p-ejnamq"
+  ],
+  "title": "String Quartet in G minor, Op. 14",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "14"
+    }
+  ],
+  "key": "G minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

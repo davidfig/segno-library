@@ -1,0 +1,84 @@
+{
+  "id": "v-vk5ypj",
+  "work": "w-f8rv85",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #346160",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/346160"
+  },
+  "credits": [
+    {
+      "name": "magicou and viddler",
+      "role": "encoder"
+    },
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/7555331",
+    "id": "7555331",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Smyth%2C_Ethel/String_Quartet_in_E_minor/sq7555331.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets, transcribed by magicou and viddler",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 3.6.2",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 923
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 923
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 923
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 923
+    }
+  ],
+  "bars": 923,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "3691/3692",
+    "exceptions": [
+      {
+        "part": "Violin 1",
+        "bar": "92",
+        "note": "4.010416666666667 of 4 quarters"
+      }
+    ],
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "f3baca3d9176d10b2fc67dd5197f8a0bbbeb829309a9f9e4a21a41f9954362f3",
+      "bytes": 386954,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

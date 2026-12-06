@@ -1,0 +1,22 @@
+{
+  "id": "w-1129j0",
+  "composers": [
+    "p-dh4wpf"
+  ],
+  "title": "String Quartet No. 1, Op. 35",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "35"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

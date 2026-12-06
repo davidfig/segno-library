@@ -1,0 +1,23 @@
+{
+  "id": "w-9z1sj2",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet No. 8 in F major, K.168",
+  "catalogue": [
+    {
+      "system": "K",
+      "number": "168"
+    }
+  ],
+  "key": "F major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

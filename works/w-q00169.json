@@ -1,0 +1,22 @@
+{
+  "id": "w-q00169",
+  "composers": [
+    "p-sthta2"
+  ],
+  "title": "String Quartet, Op. 19",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "19"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

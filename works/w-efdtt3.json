@@ -1,0 +1,22 @@
+{
+  "id": "w-efdtt3",
+  "composers": [
+    "p-mwj2sw"
+  ],
+  "title": "String Quartet No. 3, Op. 41 No. 3",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "41 No. 3"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

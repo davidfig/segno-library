@@ -1,0 +1,27 @@
+{
+  "id": "w-fpwpps",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet No. 16 in E-flat major, K.428/421b (Op. 10, No. 4)",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "10 No. 4"
+    },
+    {
+      "system": "K",
+      "number": "428"
+    }
+  ],
+  "key": "E♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

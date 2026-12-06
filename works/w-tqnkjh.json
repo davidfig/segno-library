@@ -1,0 +1,22 @@
+{
+  "id": "w-tqnkjh",
+  "composers": [
+    "p-2tv9wa"
+  ],
+  "title": "Echo of Songs, B.152",
+  "catalogue": [
+    {
+      "system": "B",
+      "number": "152"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 12,
+  "genre": "string quartet"
+}

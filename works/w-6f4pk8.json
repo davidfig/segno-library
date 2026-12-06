@@ -1,0 +1,22 @@
+{
+  "id": "w-6f4pk8",
+  "composers": [
+    "p-48srnz"
+  ],
+  "title": "String Quartet No. 12, Op. 127",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "127"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

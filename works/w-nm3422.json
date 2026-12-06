@@ -1,0 +1,22 @@
+{
+  "id": "w-nm3422",
+  "composers": [
+    "p-2tv9wa"
+  ],
+  "title": "String Quartet No. 12, Op. 96 (“American”)",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "96"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

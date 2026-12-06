@@ -1,0 +1,17 @@
+{
+  "id": "w-vze5qc",
+  "composers": [
+    "p-qta2q7"
+  ],
+  "title": "String Quartet in A minor",
+  "key": "A minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 3,
+  "genre": "string quartet"
+}

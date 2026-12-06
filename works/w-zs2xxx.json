@@ -1,0 +1,22 @@
+{
+  "id": "w-zs2xxx",
+  "composers": [
+    "p-ah2wqq"
+  ],
+  "title": "String Quartet, Op. 16 No. 1",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "16 No. 1"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

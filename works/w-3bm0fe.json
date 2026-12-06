@@ -1,0 +1,27 @@
+{
+  "id": "w-3bm0fe",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet No. 19 in C major, K.465 (Op. 10, No. 6)",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "10 No. 6"
+    },
+    {
+      "system": "K",
+      "number": "465"
+    }
+  ],
+  "key": "C major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

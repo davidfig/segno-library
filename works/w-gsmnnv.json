@@ -1,0 +1,22 @@
+{
+  "id": "w-gsmnnv",
+  "composers": [
+    "p-48srnz"
+  ],
+  "title": "String Quartet No. 5, Op. 18 No. 5",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "18 No. 5"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

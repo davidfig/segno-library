@@ -1,0 +1,22 @@
+{
+  "id": "w-fgy38h",
+  "composers": [
+    "p-0cmttr"
+  ],
+  "title": "String Quartet No. 3, Op. 74",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "74"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

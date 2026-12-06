@@ -1,0 +1,27 @@
+{
+  "id": "w-e3jtvg",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in A major, Hob.III:7, Op. 2 No. 1",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "2 No. 1"
+    },
+    {
+      "system": "Hob",
+      "number": "III:7"
+    }
+  ],
+  "key": "A major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 5,
+  "genre": "string quartet"
+}

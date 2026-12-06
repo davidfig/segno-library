@@ -1,0 +1,22 @@
+{
+  "id": "w-0dereq",
+  "composers": [
+    "p-n14msa"
+  ],
+  "title": "String Quartet No. 1, Op. 2",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "2"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

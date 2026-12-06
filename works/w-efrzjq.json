@@ -1,0 +1,23 @@
+{
+  "id": "w-efrzjq",
+  "composers": [
+    "p-xc9deh"
+  ],
+  "title": "String Quartet in E-flat major, D.87, No. 10",
+  "catalogue": [
+    {
+      "system": "D",
+      "number": "87"
+    }
+  ],
+  "key": "E♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

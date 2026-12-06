@@ -1,0 +1,77 @@
+{
+  "id": "v-xcnhjt",
+  "work": "w-ndyejw",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #23028",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/23028"
+  },
+  "credits": [
+    {
+      "name": "pental",
+      "role": "encoder"
+    },
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/7358708",
+    "id": "7358708",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Faur%C3%A9%2C_Gabriel/String_Quartet%2C_Op.121/sq7358708.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets, transcribed by pental",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 3.6.2",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 679
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 679
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 679
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 679
+    }
+  ],
+  "bars": 679,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "2716/2716",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "808338a8cddd1c626e2e0a3e8eb7d19f488bae1b18181e756ffc838e67fc4c1e",
+      "bytes": 165515,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

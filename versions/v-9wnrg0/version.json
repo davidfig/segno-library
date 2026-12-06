@@ -1,0 +1,77 @@
+{
+  "id": "v-9wnrg0",
+  "work": "w-rce6mk",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #748465",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/748465"
+  },
+  "credits": [
+    {
+      "name": "markpearse",
+      "role": "encoder"
+    },
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/8818128",
+    "id": "8818128",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Mayer%2C_Emilie/String_Quartet_in_A_Major/sq8818128.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets, transcribed by markpearse",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 3.6.2",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 909
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 909
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 909
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 909
+    }
+  ],
+  "bars": 909,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "3636/3636",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "2611f2062437829a90439f7c07463261ddff262c1ea2cc29f765b33223791c4c",
+      "bytes": 212862,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

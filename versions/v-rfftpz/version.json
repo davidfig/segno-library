@@ -1,0 +1,77 @@
+{
+  "id": "v-rfftpz",
+  "work": "w-fpwpps",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #64138",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/64138"
+  },
+  "credits": [
+    {
+      "name": "Controlledgoose",
+      "role": "encoder"
+    },
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/7302710",
+    "id": "7302710",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Mozart%2C_Wolfgang_Amadeus/String_Quartet_No.16_in_E-flat_major%2C_K.428421b_(Op._10%2C_No._4)/sq7302710.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets, transcribed by Controlledgoose",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 3.6.2",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 710
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 710
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 710
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 710
+    }
+  ],
+  "bars": 710,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "2840/2840",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "1ac1d1ddf2b1dfb570e5bee06ca98b2c7815c321b2e3dffcbafb4b849727bf45",
+      "bytes": 160378,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

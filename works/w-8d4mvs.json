@@ -1,0 +1,22 @@
+{
+  "id": "w-8d4mvs",
+  "composers": [
+    "p-w6w8r3"
+  ],
+  "title": "String Quartet No. 1, Op. 7 (Sz.40)",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "7"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 3,
+  "genre": "string quartet"
+}

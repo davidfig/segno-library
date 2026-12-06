@@ -1,0 +1,23 @@
+{
+  "id": "w-6qcem6",
+  "composers": [
+    "p-xc9deh"
+  ],
+  "title": "String Quartet in A minor, D.804, No. 13",
+  "catalogue": [
+    {
+      "system": "D",
+      "number": "804"
+    }
+  ],
+  "key": "A minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

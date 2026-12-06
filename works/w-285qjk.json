@@ -1,0 +1,17 @@
+{
+  "id": "w-285qjk",
+  "composers": [
+    "p-e07xkq"
+  ],
+  "title": "String Quartet No. 2 in A major",
+  "key": "A major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

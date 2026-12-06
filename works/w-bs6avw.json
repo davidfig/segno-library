@@ -1,0 +1,27 @@
+{
+  "id": "w-bs6avw",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in B-flat major, Hob.III:23, Op. 9 No. 5",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "9 No. 5"
+    },
+    {
+      "system": "Hob",
+      "number": "III:23"
+    }
+  ],
+  "key": "B♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

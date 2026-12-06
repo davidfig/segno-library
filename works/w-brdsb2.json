@@ -1,0 +1,22 @@
+{
+  "id": "w-brdsb2",
+  "composers": [
+    "p-w6w8r3"
+  ],
+  "title": "String Quartet No. 2, Op. 17 (Sz.67)",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "17"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 3,
+  "genre": "string quartet"
+}

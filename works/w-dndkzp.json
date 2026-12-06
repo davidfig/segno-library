@@ -1,0 +1,17 @@
+{
+  "id": "w-dndkzp",
+  "composers": [
+    "p-b8ks2t"
+  ],
+  "title": "String Quartet No. 9 in D major",
+  "key": "D major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 2,
+  "genre": "string quartet"
+}

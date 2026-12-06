@@ -1,0 +1,23 @@
+{
+  "id": "w-chsmdc",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet No. 21 in D major, K.575",
+  "catalogue": [
+    {
+      "system": "K",
+      "number": "575"
+    }
+  ],
+  "key": "D major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

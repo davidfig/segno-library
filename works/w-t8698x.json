@@ -1,0 +1,23 @@
+{
+  "id": "w-t8698x",
+  "composers": [
+    "p-xc9deh"
+  ],
+  "title": "String Quartet in C minor, D.703, No. 12",
+  "catalogue": [
+    {
+      "system": "D",
+      "number": "703"
+    }
+  ],
+  "key": "C minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 1,
+  "genre": "string quartet"
+}

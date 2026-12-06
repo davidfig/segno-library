@@ -1,0 +1,23 @@
+{
+  "id": "w-fzb8qd",
+  "composers": [
+    "p-48srnz"
+  ],
+  "title": "String Quartet No. 14 in C♯ minor, Op. 131",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "131"
+    }
+  ],
+  "key": "C♯ minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 7,
+  "genre": "string quartet"
+}

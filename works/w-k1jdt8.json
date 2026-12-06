@@ -1,0 +1,27 @@
+{
+  "id": "w-k1jdt8",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in F minor, Hob.III:35, Op. 20 No. 5",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "20 No. 5"
+    },
+    {
+      "system": "Hob",
+      "number": "III:35"
+    }
+  ],
+  "key": "F minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

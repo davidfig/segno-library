@@ -1,0 +1,17 @@
+{
+  "id": "w-v8xm69",
+  "composers": [
+    "p-pajeg2"
+  ],
+  "title": "String Quartet in G minor, W 2a.1",
+  "key": "G minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 3,
+  "genre": "string quartet"
+}

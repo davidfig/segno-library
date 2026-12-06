@@ -1,0 +1,23 @@
+{
+  "id": "w-x7gyqx",
+  "composers": [
+    "p-2ghe4d"
+  ],
+  "title": "String Quartet in G minor, Op. 1 No. 5",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "1 No. 5"
+    }
+  ],
+  "key": "G minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 2,
+  "genre": "string quartet"
+}

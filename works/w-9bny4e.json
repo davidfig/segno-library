@@ -1,0 +1,17 @@
+{
+  "id": "w-9bny4e",
+  "composers": [
+    "p-etxzqs"
+  ],
+  "title": "String Quartet in E minor",
+  "key": "E minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

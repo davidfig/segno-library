@@ -1,0 +1,82 @@
+# Segno public library
+
+Public-domain sheet music for [Segno](https://segno.band), as MusicXML: anyone can search it and add pieces to their
+own library from inside Segno. Published at **https://library.segno.band**.
+
+A **work** is the music (Dvořák, String Quartet No. 12, Op. 96). A **version** is one file of it: an edition, an
+arrangement, a transcription, or a corrected copy. A work can have many versions, and every version records where it
+came from, its licence, who made it, and how it was checked.
+
+## What goes in
+
+A version is accepted only if:
+
+1. **Its own licence allows copying and changes:** public domain, CC0, CC BY, CC BY-SA, MutopiaBSD, or a copyleft
+   licence (CPDL, GPL, GFDL, Free Art License). Never NC, ND, performance-restricted, religious-use-only, or a file
+   with no stated licence. The list is `LICENCES` in [`tools/licence.ts`](tools/licence.ts).
+2. **The music is public domain in both the US and life+70 countries:** first published at least 96 years ago (1930
+   or earlier, in 2026), and every composer and lyricist died at least 71 years ago (1955 or earlier, in 2026). The
+   rule moves forward every 1 January. A version whose work has no publication year passes only if every author died
+   by the US cut-off; otherwise it's held until someone records the year.
+3. **The edition it copies is free too.** A copy of a modern urtext (Henle, Bärenreiter) isn't, even when the composer
+   died centuries ago. `basedOn` names the edition.
+
+Every credit a licence asks for is shown in Segno: under the title in the library and at the foot of every page.
+
+## Layout
+
+```
+people/p-xxxxxx.json             composers, lyricists, editors (with death years, for rule 2)
+works/w-xxxxxx.json              works
+versions/v-xxxxxx/version.json   a version: source, licence, credits, parts, checks, revisions
+versions/v-xxxxxx/score.mxl      its MusicXML (latest revision)
+tools/                           import, check, build
+site/index.html                  the page at library.segno.band
+```
+
+IDs are a letter, a dash and 6 base-32 characters. They never change and are never reused. Record types are in
+[`tools/model.ts`](tools/model.ts).
+
+A fix that makes a file match its source better is a new **revision** of the same version. A change that departs from
+the source (fingerings, bowings, a simplified passage, a transposition) is a new **version** based on the old one.
+
+## Commands
+
+```bash
+pnpm install
+pnpm import:openscore          # import OpenScore String Quartets (CC0), pinned to the latest commit
+pnpm check                     # check every record; lists held versions and bars that don't add up
+pnpm build                     # check, then write dist/: catalogue.json, catalogue.meta.json, files/<sha256>.mxl
+pnpm dev                       # build and serve dist/ on http://localhost:5250
+pnpm deploy                    # build and publish to library.segno.band (Cloudflare)
+```
+
+To try a local build in Segno, run in Segno's browser console:
+`localStorage.setItem('segno.libraryUrl', 'http://localhost:5250')`, then reload (remove it to go back).
+
+## Checks
+
+- **Bar lengths:** every bar must add up to its time signature. Short bars are fine at a pickup, beside a repeat, an
+  ending or a double bar, and in pairs that make one whole bar; overfull bars never are. Bars that fail are listed in
+  `check.exceptions` for a reviewer.
+- **Check levels:** `auto` (machine checks only), `spot-checked` (someone compared some systems with the source),
+  `proofread` (every bar). Segno shows the level.
+
+## Sources
+
+| Source | Status |
+|---|---|
+| [OpenScore String Quartets](https://github.com/OpenScore/StringQuartets) (CC0) | Imported: 196 scores with MusicXML in the repo; 24 held until their publication years are recorded. One score has no .mxl yet. |
+| [OpenScore Lieder](https://github.com/OpenScore/Lieder) (CC0) | Next for singers. |
+| [Mutopia](https://www.mutopiaproject.org/) (PD, CC BY, CC BY-SA) | Planned; needs a LilyPond → MusicXML path. |
+| Born-digital PDFs from IMSLP and Wikimedia Commons | Planned, by hand, through Segno's PDF reader. No automated downloading from IMSLP. |
+
+## Contributing
+
+Open a pull request that adds a version folder, or an issue with the files attached. A person reviews every
+contribution before it goes in.
+
+## Licence
+
+The catalogue, the records and the tools are [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Each score
+carries its own licence, recorded in its `version.json`.

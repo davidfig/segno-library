@@ -1,0 +1,77 @@
+{
+  "id": "v-sjd88t",
+  "work": "w-86vn1c",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #05268",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/05268"
+  },
+  "credits": [
+    {
+      "name": "Gijs Bikker",
+      "role": "encoder"
+    },
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/8075304",
+    "id": "8075304",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Haydn%2C_Joseph/String_Quartet_in_E-flat_major%2C_Hob.III31%2C_Op.20_No.1/sq8075304.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets, transcribed by Gijs Bikker",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 3.6.2",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 436
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 436
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 436
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 436
+    }
+  ],
+  "bars": 436,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "1744/1744",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "9b07098224c11e5a8e946d0368305d114f430d9f61da321c9f3cb962b9a33d5c",
+      "bytes": 98075,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

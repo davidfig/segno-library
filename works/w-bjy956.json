@@ -1,0 +1,23 @@
+{
+  "id": "w-bjy956",
+  "composers": [
+    "p-2ghe4d"
+  ],
+  "title": "String Quartet in D major, Op. 1 No. 6",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "1 No. 6"
+    }
+  ],
+  "key": "D major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 2,
+  "genre": "string quartet"
+}

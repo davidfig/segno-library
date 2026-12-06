@@ -1,0 +1,94 @@
+{
+  "id": "v-fw9rz1",
+  "work": "w-8d4mvs",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #18895",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/18895"
+  },
+  "credits": [
+    {
+      "name": "mooing and Gijs Bikker",
+      "role": "encoder"
+    },
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/7295726",
+    "id": "7295726",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Bart%C3%B3k%2C_B%C3%A9la/String_Quartet_No.1%2C_Op.7_(Sz.40)/sq7295726.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets, transcribed by mooing and Gijs Bikker",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 3.6.2",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 851
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 851
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 851
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 851
+    }
+  ],
+  "bars": 851,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "3401/3404",
+    "exceptions": [
+      {
+        "part": "Violin 1",
+        "bar": "322",
+        "note": "0.5 of 6 quarters"
+      },
+      {
+        "part": "Violin 2",
+        "bar": "322",
+        "note": "0.5 of 6 quarters"
+      },
+      {
+        "part": "Violoncello",
+        "bar": "322",
+        "note": "0.5 of 6 quarters"
+      }
+    ],
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "d1ab452b10100efc2422aba8693b04570836cbbed7a1840a0bf67b506b32e1f2",
+      "bytes": 279319,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

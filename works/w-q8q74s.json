@@ -1,0 +1,27 @@
+{
+  "id": "w-q8q74s",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in C major, Hob.III:77, Op. 76 No. 3",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "76 No. 3"
+    },
+    {
+      "system": "Hob",
+      "number": "III:77"
+    }
+  ],
+  "key": "C major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

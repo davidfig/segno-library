@@ -1,0 +1,27 @@
+{
+  "id": "w-f4a1t9",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in G major, Hob.III:4, Op. 1 No. 4",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "1 No. 4"
+    },
+    {
+      "system": "Hob",
+      "number": "III:4"
+    }
+  ],
+  "key": "G major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 5,
+  "genre": "string quartet"
+}

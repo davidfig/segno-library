@@ -1,0 +1,27 @@
+{
+  "id": "w-epffyz",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet No. 15 in D minor, K.421/417b (Op. 10, No. 2)",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "10 No. 2"
+    },
+    {
+      "system": "K",
+      "number": "421"
+    }
+  ],
+  "key": "D minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "w-vx3gtr",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in F major, Hob.III:73, Op. 74 No. 2",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "74 No. 2"
+    },
+    {
+      "system": "Hob",
+      "number": "III:73"
+    }
+  ],
+  "key": "F major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

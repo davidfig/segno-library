@@ -1,0 +1,22 @@
+{
+  "id": "w-bfz4qx",
+  "composers": [
+    "p-48srnz"
+  ],
+  "title": "String Quartet No. 2, Op. 18 No. 2",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "18 No. 2"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

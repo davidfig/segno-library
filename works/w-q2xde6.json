@@ -1,0 +1,27 @@
+{
+  "id": "w-q2xde6",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet No. 17 in B-flat major, K.458 (Op. 10, No. 3)",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "10 No. 3"
+    },
+    {
+      "system": "K",
+      "number": "458"
+    }
+  ],
+  "key": "B♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

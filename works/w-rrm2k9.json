@@ -1,0 +1,16 @@
+{
+  "id": "w-rrm2k9",
+  "composers": [
+    "p-8gh4fw"
+  ],
+  "title": "String Quartet No. 1 “Kreutzer Sonata”",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "w-7z55nn",
+  "composers": [
+    "p-2tv9wa"
+  ],
+  "title": "String Quartet No. 14, Op. 105",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "105"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

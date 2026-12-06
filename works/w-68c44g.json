@@ -1,0 +1,27 @@
+{
+  "id": "w-68c44g",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in A major, Hob.III:24, Op. 9 No. 6",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "9 No. 6"
+    },
+    {
+      "system": "Hob",
+      "number": "III:24"
+    }
+  ],
+  "key": "A major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

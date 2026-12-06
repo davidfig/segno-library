@@ -1,0 +1,23 @@
+{
+  "id": "w-kj4h4m",
+  "composers": [
+    "p-xc9deh"
+  ],
+  "title": "String Quartet in G major, D.887, No. 15",
+  "catalogue": [
+    {
+      "system": "D",
+      "number": "887"
+    }
+  ],
+  "key": "G major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "w-h4vmh8",
+  "composers": [
+    "p-vzatp2"
+  ],
+  "title": "String Quartet No. 1, Op. 27",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "27"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

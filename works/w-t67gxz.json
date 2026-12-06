@@ -1,0 +1,17 @@
+{
+  "id": "w-t67gxz",
+  "composers": [
+    "p-ts3hs3"
+  ],
+  "title": "String Quartet in C minor, RH 189",
+  "key": "C minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 2,
+  "genre": "string quartet"
+}

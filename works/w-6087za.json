@@ -1,0 +1,23 @@
+{
+  "id": "w-6087za",
+  "composers": [
+    "p-2ghe4d"
+  ],
+  "title": "String Quartet in E-flat major, Op. 1 No. 2",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "1 No. 2"
+    }
+  ],
+  "key": "E♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 2,
+  "genre": "string quartet"
+}

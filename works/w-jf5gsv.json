@@ -1,0 +1,22 @@
+{
+  "id": "w-jf5gsv",
+  "composers": [
+    "p-48srnz"
+  ],
+  "title": "String Quartet No. 1, Op. 18 No. 1",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "18 No. 1"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

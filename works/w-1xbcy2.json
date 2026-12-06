@@ -1,0 +1,27 @@
+{
+  "id": "w-1xbcy2",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in G minor, Hob.III:74, Op. 74 No. 3 (The Horseman)",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "74 No. 3"
+    },
+    {
+      "system": "Hob",
+      "number": "III:74"
+    }
+  ],
+  "key": "G minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

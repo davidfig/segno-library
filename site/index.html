@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Segno public library</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1d1d1f; --bg: #fbfaf7; --muted: #6b6b70; --accent: #8a5a2b; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #ececee; --bg: #17171a; --muted: #9c9ca3; --accent: #d4a373; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.55 Georgia, 'Times New Roman', serif; }
+  main { max-width: 38rem; margin: 0 auto; padding: 3rem 1rem; }
+  h1 { font-weight: normal; font-size: 2rem; margin: 0 0 1rem; }
+  p { margin: 0 0 1rem; }
+  .muted { color: var(--muted); font-size: 0.9rem; }
+  a { color: var(--accent); }
+  code { font-size: 0.9em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>𝄋 Segno public library</h1>
+  <p>Public-domain sheet music for <a href="https://segno.band">Segno</a>: {{works}} works in {{versions}} versions, as MusicXML. Search and add them from Segno's library.</p>
+  <p>Every score is free to copy and change: public domain, CC0, or a licence like CC BY or CC BY-SA that asks for credit, which Segno shows on the music. The catalogue itself is CC0.</p>
+  <p class="muted">For programs: <a href="catalogue.json"><code>catalogue.json</code></a> lists everything; scores are at <code>files/&lt;sha256&gt;.mxl</code>. Updated {{built}}.</p>
+</main>
+</body>
+</html>

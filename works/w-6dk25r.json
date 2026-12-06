@@ -1,0 +1,22 @@
+{
+  "id": "w-6dk25r",
+  "composers": [
+    "p-2tv9wa"
+  ],
+  "title": "String Quartet No. 8, Op. 80",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "80"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

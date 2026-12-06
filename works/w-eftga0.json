@@ -1,0 +1,27 @@
+{
+  "id": "w-eftga0",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in G minor, Hob.III:33, Op. 20 No. 3",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "20 No. 3"
+    },
+    {
+      "system": "Hob",
+      "number": "III:33"
+    }
+  ],
+  "key": "G minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "w-3ed0kf",
+  "composers": [
+    "p-e07xkq"
+  ],
+  "title": "String Quartet No. 1 in D minor",
+  "key": "D minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

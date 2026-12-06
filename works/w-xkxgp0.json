@@ -1,0 +1,23 @@
+{
+  "id": "w-xkxgp0",
+  "composers": [
+    "p-a91wj0"
+  ],
+  "title": "String Quartet in A major, Op. 2",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "2"
+    }
+  ],
+  "key": "A major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

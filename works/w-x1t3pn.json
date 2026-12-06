@@ -1,0 +1,27 @@
+{
+  "id": "w-x1t3pn",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in B-flat major, Hob.III:78, Op. 76 No. 4",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "76 No. 4"
+    },
+    {
+      "system": "Hob",
+      "number": "III:78"
+    }
+  ],
+  "key": "B♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "v-2frkyn",
+  "work": "w-xkacyy",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #10971",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/10971"
+  },
+  "credits": [
+    {
+      "name": "markpearse and ashmoggs",
+      "role": "encoder"
+    },
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/7224846",
+    "id": "7224846",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Mendelssohn%2C_Felix/String_Quartet_No.1%2C_Op.12/sq7224846.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets, transcribed by markpearse and ashmoggs",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 3.6.2",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 807
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 807
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 807
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 807
+    }
+  ],
+  "bars": 807,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "3228/3228",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "4e2b85ef35d493fa7e19ca6fe59522bd5f5914b8994b49a2851c310682333c4a",
+      "bytes": 235048,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

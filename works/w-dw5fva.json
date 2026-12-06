@@ -1,0 +1,23 @@
+{
+  "id": "w-dw5fva",
+  "composers": [
+    "p-xc9deh"
+  ],
+  "title": "String Quartet in E major, D.353, No. 11",
+  "catalogue": [
+    {
+      "system": "D",
+      "number": "353"
+    }
+  ],
+  "key": "E major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

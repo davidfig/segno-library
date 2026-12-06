@@ -1,0 +1,23 @@
+{
+  "id": "w-atnk95",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet in C major, K.170",
+  "catalogue": [
+    {
+      "system": "K",
+      "number": "170"
+    }
+  ],
+  "key": "C major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

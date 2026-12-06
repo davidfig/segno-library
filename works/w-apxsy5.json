@@ -1,0 +1,17 @@
+{
+  "id": "w-apxsy5",
+  "composers": [
+    "p-e1vqwb"
+  ],
+  "title": "String Quartet in A major",
+  "key": "A major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "w-0k5g6x",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in D major, Hob.III:79, Op. 76 No. 5",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "76 No. 5"
+    },
+    {
+      "system": "Hob",
+      "number": "III:79"
+    }
+  ],
+  "key": "D major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "w-egeww6",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet No. 3 in G major, K.156 (K. 134b)",
+  "catalogue": [
+    {
+      "system": "K",
+      "number": "156"
+    }
+  ],
+  "key": "G major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 3,
+  "genre": "string quartet"
+}

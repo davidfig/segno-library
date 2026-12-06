@@ -1,0 +1,17 @@
+{
+  "id": "w-qkmmec",
+  "composers": [
+    "p-gdm01n"
+  ],
+  "title": "String Quartet No. 3 in A minor",
+  "key": "A minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

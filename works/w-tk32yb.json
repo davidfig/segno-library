@@ -1,0 +1,23 @@
+{
+  "id": "w-tk32yb",
+  "composers": [
+    "p-n42057"
+  ],
+  "title": "String Quartet No. 6 in F Minor, Op. 80",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "80"
+    }
+  ],
+  "key": "F minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

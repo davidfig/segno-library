@@ -1,0 +1,17 @@
+{
+  "id": "w-a1tpan",
+  "composers": [
+    "p-52f3hn"
+  ],
+  "title": "String Quartet in B-flat major, Kr.192",
+  "key": "B♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 3,
+  "genre": "string quartet"
+}

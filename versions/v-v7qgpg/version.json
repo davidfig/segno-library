@@ -1,0 +1,77 @@
+{
+  "id": "v-v7qgpg",
+  "work": "w-9m1jzz",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #06537",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/06537"
+  },
+  "credits": [
+    {
+      "name": "ashmoggs and flutemouse",
+      "role": "encoder"
+    },
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/7123582",
+    "id": "7123582",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Haydn%2C_Joseph/String_Quartet_in_B-flat_major%2C_Hob.III67%2C_Op.64_No.3/sq7123582.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets, transcribed by ashmoggs and flutemouse",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 3.6.2",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 615
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 615
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 615
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 615
+    }
+  ],
+  "bars": 615,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "2460/2460",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "b62ced6c43fcaa356fba469750f2563d23b42c8eec6ce98aa639f08b77bd2bbf",
+      "bytes": 152152,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

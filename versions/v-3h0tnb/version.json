@@ -1,0 +1,99 @@
+{
+  "id": "v-3h0tnb",
+  "work": "w-wykrt5",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #04771",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/04771"
+  },
+  "credits": [
+    {
+      "name": "markpearse",
+      "role": "encoder"
+    },
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/10502527",
+    "id": "10502527",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Beethoven%2C_Ludwig_van/Grosse_Fuge_in_B-flat_major%2C_Op.133/sq10502527.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets, transcribed by markpearse",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 3.6.2",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 742
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 742
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 742
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 742
+    }
+  ],
+  "bars": 742,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "2964/2968",
+    "exceptions": [
+      {
+        "part": "Violin 1",
+        "bar": "662",
+        "note": "1 of 2 quarters"
+      },
+      {
+        "part": "Violin 2",
+        "bar": "662",
+        "note": "1 of 2 quarters"
+      },
+      {
+        "part": "Viola",
+        "bar": "662",
+        "note": "1 of 2 quarters"
+      },
+      {
+        "part": "Violoncello",
+        "bar": "662",
+        "note": "1 of 2 quarters"
+      }
+    ],
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "58900655a378de388b3a485d76def87a097c9a63aa94cc00bb8d9a8b62a42862",
+      "bytes": 184239,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

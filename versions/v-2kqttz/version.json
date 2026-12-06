@@ -1,0 +1,125 @@
+{
+  "id": "v-2kqttz",
+  "work": "w-c5kq4h",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #22756",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/22756"
+  },
+  "credits": [
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/8955300",
+    "id": "8955300",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Berg%2C_Alban/String_Quartet%2C_Op.3/sq8955300.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 3.6.2",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Klang",
+      "bars": 420
+    },
+    {
+      "id": "P2",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 420
+    },
+    {
+      "id": "P3",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 420
+    },
+    {
+      "id": "P4",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 420
+    },
+    {
+      "id": "P5",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 420
+    },
+    {
+      "id": "P6",
+      "name": "Klang",
+      "bars": 420
+    }
+  ],
+  "bars": 420,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "2512/2520",
+    "exceptions": [
+      {
+        "part": "Violin 1",
+        "bar": "11",
+        "note": "1.5 of 4.5 quarters"
+      },
+      {
+        "part": "Violin 1",
+        "bar": "12",
+        "note": "1.5 of 4.5 quarters"
+      },
+      {
+        "part": "Violin 1",
+        "bar": "13",
+        "note": "1.5 of 4.5 quarters"
+      },
+      {
+        "part": "Violin 1",
+        "bar": "14",
+        "note": "1.5 of 4.5 quarters"
+      },
+      {
+        "part": "Violin 1",
+        "bar": "15",
+        "note": "1.5 of 4.5 quarters"
+      },
+      {
+        "part": "Violin 1",
+        "bar": "16",
+        "note": "1.5 of 4.5 quarters"
+      },
+      {
+        "part": "Violin 1",
+        "bar": "17",
+        "note": "1.5 of 4.5 quarters"
+      },
+      {
+        "part": "Violin 1",
+        "bar": "18",
+        "note": "1.5 of 4.5 quarters"
+      }
+    ],
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "93ed98f590e370f230627b12792f947de25c38dff0fd1fbe4d855ebe3f5bd749",
+      "bytes": 335079,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

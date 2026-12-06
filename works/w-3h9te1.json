@@ -1,0 +1,17 @@
+{
+  "id": "w-3h9te1",
+  "composers": [
+    "p-sg092k"
+  ],
+  "title": "String Quartet in A major",
+  "key": "A major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

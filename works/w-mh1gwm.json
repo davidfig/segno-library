@@ -1,0 +1,22 @@
+{
+  "id": "w-mh1gwm",
+  "composers": [
+    "p-6g40t0"
+  ],
+  "title": "String Quartet No. 1, Op. 13",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "13"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

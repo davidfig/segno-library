@@ -1,0 +1,27 @@
+{
+  "id": "w-f6xfnp",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in C major, Hob.III:6, Op. 1 No. 6",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "1 No. 6"
+    },
+    {
+      "system": "Hob",
+      "number": "III:6"
+    }
+  ],
+  "key": "C major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 5,
+  "genre": "string quartet"
+}

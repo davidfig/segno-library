@@ -1,0 +1,23 @@
+{
+  "id": "w-me3msn",
+  "composers": [
+    "p-xc9deh"
+  ],
+  "title": "String Quartet in D minor, D.810, No. 14 (“Death and the Maiden”)",
+  "catalogue": [
+    {
+      "system": "D",
+      "number": "810"
+    }
+  ],
+  "key": "D minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

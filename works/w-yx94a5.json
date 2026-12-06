@@ -1,0 +1,22 @@
+{
+  "id": "w-yx94a5",
+  "composers": [
+    "p-nxn45g"
+  ],
+  "title": "String Quartet No. 2, Op. 15",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "15"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 6,
+  "genre": "string quartet"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "w-87bsd0",
+  "composers": [
+    "p-0cmttr"
+  ],
+  "title": "String Quartet No. 2, Op. 54 No. 2",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "54 No. 2"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 3,
+  "genre": "string quartet"
+}

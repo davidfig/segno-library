@@ -1,0 +1,15 @@
+{
+    "$schema": "./node_modules/wrangler/config-schema.json",
+    "name": "segno-library",
+    "compatibility_date": "2026-12-01",
+
+    // Static files only: the catalogue and the scores, built by `pnpm build` (tools/build.ts) into dist/.
+    // dist/_headers sets CORS (open: public data) and caching (scores are named by their hash, so cached forever).
+    "assets": {
+        "directory": "./dist"
+    },
+
+    // Original PDFs go to an R2 bucket on files.segno.band, set up separately (not needed until the first PDF).
+
+    "routes": [{ "pattern": "library.segno.band", "custom_domain": true }]
+}

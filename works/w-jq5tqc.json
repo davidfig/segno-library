@@ -1,0 +1,23 @@
+{
+  "id": "w-jq5tqc",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet No. 2 in D major, K.155/134a",
+  "catalogue": [
+    {
+      "system": "K",
+      "number": "155"
+    }
+  ],
+  "key": "D major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 3,
+  "genre": "string quartet"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "w-7j0pj4",
+  "composers": [
+    "p-92cv78"
+  ],
+  "title": "String Quartet No. 1, Op. 11",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "11"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

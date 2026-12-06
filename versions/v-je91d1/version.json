@@ -1,0 +1,77 @@
+{
+  "id": "v-je91d1",
+  "work": "w-7stgb9",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #233166",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/233166"
+  },
+  "credits": [
+    {
+      "name": "Budimba",
+      "role": "encoder"
+    },
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/26406961",
+    "id": "26406961",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Reger%2C_Max/String_Quartet_No.5%2C_Op.121/sq26406961.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets, transcribed by Budimba",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 4.7.4",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 1246
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 1246
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 1246
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 1246
+    }
+  ],
+  "bars": 1246,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "4984/4984",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "5a1e1d9e96317f54c4d2b4464cfe8adfe1228821c21584ef76c9c4a4c8a6ce8e",
+      "bytes": 516693,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

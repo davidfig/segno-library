@@ -1,0 +1,77 @@
+{
+  "id": "v-wrepd4",
+  "work": "w-djcrj4",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #27833",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/27833"
+  },
+  "credits": [
+    {
+      "name": "ashmoggs",
+      "role": "encoder"
+    },
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/8944152",
+    "id": "8944152",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Zemlinsky%2C_Alexander_von/String_Quartet_No.1%2C_Op.4/sq8944152.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets, transcribed by ashmoggs",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 3.6.2",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 981
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 981
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 981
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 981
+    }
+  ],
+  "bars": 981,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "3924/3924",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "a120e9a478fb922c9ab474b0daaeb633c92430af5d4f487be6112cbd5d7e1a7f",
+      "bytes": 309894,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

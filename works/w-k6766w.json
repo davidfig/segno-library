@@ -1,0 +1,22 @@
+{
+  "id": "w-k6766w",
+  "composers": [
+    "p-n42057"
+  ],
+  "title": "String Quartet No. 3, Op. 44 No. 1",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "44 No. 1"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

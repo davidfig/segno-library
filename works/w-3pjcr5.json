@@ -1,0 +1,22 @@
+{
+  "id": "w-3pjcr5",
+  "composers": [
+    "p-qcgadt"
+  ],
+  "title": "String Quartet No. 1, Op. 51",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "51"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

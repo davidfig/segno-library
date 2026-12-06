@@ -1,0 +1,22 @@
+{
+  "id": "w-wwhnzr",
+  "composers": [
+    "p-48srnz"
+  ],
+  "title": "String Quartet No. 6, Op. 18 No. 6",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "18 No. 6"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 5,
+  "genre": "string quartet"
+}

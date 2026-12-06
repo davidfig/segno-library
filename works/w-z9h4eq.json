@@ -1,0 +1,27 @@
+{
+  "id": "w-z9h4eq",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet No. 14 in G major, K.387 (Op. 10, No. 1)",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "10 No. 1"
+    },
+    {
+      "system": "K",
+      "number": "387"
+    }
+  ],
+  "key": "G major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

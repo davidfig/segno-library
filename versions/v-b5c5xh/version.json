@@ -1,0 +1,77 @@
+{
+  "id": "v-b5c5xh",
+  "work": "w-pn4247",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #551376",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/551376"
+  },
+  "credits": [
+    {
+      "name": "mozbadel",
+      "role": "encoder"
+    },
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/11246134",
+    "id": "11246134",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Viotti%2C_Giovanni_Battista/String_Quartet_in_E_minor%2C_W_2a.2/sq11246134.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets, transcribed by mozbadel",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 4.6.5",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 665
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 665
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 665
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 665
+    }
+  ],
+  "bars": 665,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "2660/2660",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "78abc71aa38e2853b1c8d9a1961dcad93892674cc211a34c3634afa824a99b98",
+      "bytes": 270358,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

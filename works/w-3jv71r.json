@@ -1,0 +1,22 @@
+{
+  "id": "w-3jv71r",
+  "composers": [
+    "p-h90z7w"
+  ],
+  "title": "String Quartet No. 2, Op. 51 No. 2",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "51 No. 2"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

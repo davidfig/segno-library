@@ -1,0 +1,26 @@
+{
+  "id": "w-r3pjre",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "Die Worte des Erlösers am Kreuze, Hob.III:50–56, Op. 51",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "51"
+    },
+    {
+      "system": "Hob",
+      "number": "III:50"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 9,
+  "genre": "string quartet"
+}

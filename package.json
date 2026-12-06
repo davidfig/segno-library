@@ -1,0 +1,28 @@
+{
+  "name": "segno-library",
+  "private": true,
+  "type": "module",
+  "description": "Segno's public-domain music library: works, versions, scores, and the build that publishes them.",
+  "license": "CC0-1.0",
+  "scripts": {
+    "import:openscore": "node tools/import-openscore.ts",
+    "check": "node tools/check.ts",
+    "build": "node tools/check.ts && node tools/build.ts",
+    "typecheck": "tsc --noEmit",
+    "dev": "pnpm build && wrangler dev --port 5250",
+    "deploy": "pnpm build && wrangler deploy"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@xmldom/xmldom": "^0.9.12",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.171.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "workerd"
+    ]
+  }
+}

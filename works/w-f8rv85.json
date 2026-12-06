@@ -1,0 +1,17 @@
+{
+  "id": "w-f8rv85",
+  "composers": [
+    "p-29vd8a"
+  ],
+  "title": "String Quartet in E minor",
+  "key": "E minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

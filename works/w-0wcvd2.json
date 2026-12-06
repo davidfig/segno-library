@@ -1,0 +1,23 @@
+{
+  "id": "w-0wcvd2",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet No. 6 in B-flat major, K.159",
+  "catalogue": [
+    {
+      "system": "K",
+      "number": "159"
+    }
+  ],
+  "key": "B♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 3,
+  "genre": "string quartet"
+}

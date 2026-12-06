@@ -1,0 +1,16 @@
+{
+  "id": "w-03gn95",
+  "composers": [
+    "p-8zx6cd"
+  ],
+  "title": "String Quartet",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

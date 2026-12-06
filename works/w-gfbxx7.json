@@ -1,0 +1,27 @@
+{
+  "id": "w-gfbxx7",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in B-flat major (“La Chasse”), Hob. III:1, Op. 1 No. 1",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "1 No. 1"
+    },
+    {
+      "system": "Hob",
+      "number": "III:1"
+    }
+  ],
+  "key": "B♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 5,
+  "genre": "string quartet"
+}

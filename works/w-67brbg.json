@@ -1,0 +1,23 @@
+{
+  "id": "w-67brbg",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet No. 4 in C major, K.157",
+  "catalogue": [
+    {
+      "system": "K",
+      "number": "157"
+    }
+  ],
+  "key": "C major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 3,
+  "genre": "string quartet"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "w-1ft5xm",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in D major, Hob.III:34, Op. 20 No. 4",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "20 No. 4"
+    },
+    {
+      "system": "Hob",
+      "number": "III:34"
+    }
+  ],
+  "key": "D major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "w-7jm73z",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in E-flat major, Hob.III:9, Op. 2 No. 3",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "2 No. 3"
+    },
+    {
+      "system": "Hob",
+      "number": "III:9"
+    }
+  ],
+  "key": "E♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 5,
+  "genre": "string quartet"
+}

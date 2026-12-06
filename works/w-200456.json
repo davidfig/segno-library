@@ -1,0 +1,27 @@
+{
+  "id": "w-200456",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in B-flat major, Hob.III:5, Op. 1 No. 5",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "1 No. 5"
+    },
+    {
+      "system": "Hob",
+      "number": "III:5"
+    }
+  ],
+  "key": "B♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 3,
+  "genre": "string quartet"
+}

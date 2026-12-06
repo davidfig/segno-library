@@ -1,0 +1,77 @@
+{
+  "id": "v-yekn57",
+  "work": "w-285qjk",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #576843",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/576843"
+  },
+  "credits": [
+    {
+      "name": "flutemouse",
+      "role": "encoder"
+    },
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/34038344",
+    "id": "34038344",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Arriaga%2C_Juan_Cris%C3%B3stomo_de/String_Quartet_No.2_in_A_major/sq34038344.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets, transcribed by flutemouse",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 4.6.5",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 770
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 770
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 770
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 770
+    }
+  ],
+  "bars": 770,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "3080/3080",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "c0da4910d9a306794b2dbfaf3026209ea789bb1c8245f52557194035e023beeb",
+      "bytes": 233727,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

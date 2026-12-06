@@ -1,0 +1,27 @@
+{
+  "id": "w-dd6d4m",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in E major, Hob.III:8, Op. 2 No. 2",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "2 No. 2"
+    },
+    {
+      "system": "Hob",
+      "number": "III:8"
+    }
+  ],
+  "key": "E major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 5,
+  "genre": "string quartet"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "w-a0gqyj",
+  "composers": [
+    "p-9f1p61"
+  ],
+  "title": "String Quartet, Op. 6",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "6"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

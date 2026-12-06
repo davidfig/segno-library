@@ -1,0 +1,23 @@
+{
+  "id": "w-rqc4yy",
+  "composers": [
+    "p-xc9deh"
+  ],
+  "title": "String Quartet in G minor, D.18, No. 1",
+  "catalogue": [
+    {
+      "system": "D",
+      "number": "18"
+    }
+  ],
+  "key": "G minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

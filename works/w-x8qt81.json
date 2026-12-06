@@ -1,0 +1,22 @@
+{
+  "id": "w-x8qt81",
+  "composers": [
+    "p-2tv9wa"
+  ],
+  "title": "String Quartet No. 11, Op. 61",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "61"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

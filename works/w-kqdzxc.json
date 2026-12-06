@@ -1,0 +1,23 @@
+{
+  "id": "w-kqdzxc",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet No. 7 in E-flat major, K.160/159a",
+  "catalogue": [
+    {
+      "system": "K",
+      "number": "160"
+    }
+  ],
+  "key": "E♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 3,
+  "genre": "string quartet"
+}

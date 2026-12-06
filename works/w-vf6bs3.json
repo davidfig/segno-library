@@ -1,0 +1,27 @@
+{
+  "id": "w-vf6bs3",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in E-flat major, Hob.III:2, Op. 1 No. 2",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "1 No. 2"
+    },
+    {
+      "system": "Hob",
+      "number": "III:2"
+    }
+  ],
+  "key": "E♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 5,
+  "genre": "string quartet"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "w-c9ez6p",
+  "composers": [
+    "p-48srnz"
+  ],
+  "title": "String Quartet No. 13 in B♭ major, Op. 130",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "130"
+    }
+  ],
+  "key": "B♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 6,
+  "genre": "string quartet"
+}

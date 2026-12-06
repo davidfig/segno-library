@@ -1,0 +1,23 @@
+{
+  "id": "w-ppcqrk",
+  "composers": [
+    "p-2ghe4d"
+  ],
+  "title": "String Quartet in C minor, Op. 1 No. 4",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "1 No. 4"
+    }
+  ],
+  "key": "C minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 2,
+  "genre": "string quartet"
+}

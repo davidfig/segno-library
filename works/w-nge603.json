@@ -1,0 +1,23 @@
+{
+  "id": "w-nge603",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet No. 22 in B-flat major, K.589",
+  "catalogue": [
+    {
+      "system": "K",
+      "number": "589"
+    }
+  ],
+  "key": "B♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

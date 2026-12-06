@@ -1,0 +1,17 @@
+{
+  "id": "w-3hqmnf",
+  "composers": [
+    "p-52f3hn"
+  ],
+  "title": "String Quartet in D major, Kr.191",
+  "key": "D major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 3,
+  "genre": "string quartet"
+}

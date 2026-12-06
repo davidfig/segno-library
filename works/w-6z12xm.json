@@ -1,0 +1,22 @@
+{
+  "id": "w-6z12xm",
+  "composers": [
+    "p-c42fbb"
+  ],
+  "title": "String Quartet, Op. 44",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "44"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 3,
+  "genre": "string quartet"
+}

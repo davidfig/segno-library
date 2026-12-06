@@ -1,0 +1,77 @@
+{
+  "id": "v-ahmtsb",
+  "work": "w-9bny4e",
+  "kind": "edition",
+  "basedOn": {
+    "edition": "IMSLP file #95663",
+    "url": "https://imslp.org/wiki/Special:ReverseLookup/95663"
+  },
+  "credits": [
+    {
+      "name": "markpearse",
+      "role": "encoder"
+    },
+    {
+      "name": "OpenScore String Quartets",
+      "role": "encoder"
+    }
+  ],
+  "source": {
+    "site": "openscore",
+    "url": "https://musescore.com/openscore-string-quartets/scores/9790696",
+    "id": "9790696",
+    "pinned": "https://raw.githubusercontent.com/OpenScore/StringQuartets/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/scores/Delius%2C_Frederick/String_Quartet_in_E_minor/sq9790696.mxl",
+    "retrieved": "2026-12-06"
+  },
+  "licence": {
+    "id": "CC0-1.0",
+    "attribution": "OpenScore String Quartets, transcribed by markpearse",
+    "statedAt": "https://github.com/OpenScore/StringQuartets/blob/2614b0b2958dd1ce3f52e172a43e5f4d0e29570f/LICENSE.txt"
+  },
+  "conversion": {
+    "method": "musescore-export",
+    "tool": "MuseScore 3.6.2",
+    "date": "2026-12-06"
+  },
+  "parts": [
+    {
+      "id": "P1",
+      "name": "Violin 1",
+      "instrument": "strings.violin",
+      "bars": 883
+    },
+    {
+      "id": "P2",
+      "name": "Violin 2",
+      "instrument": "strings.violin",
+      "bars": 883
+    },
+    {
+      "id": "P3",
+      "name": "Viola",
+      "instrument": "strings.viola",
+      "bars": 883
+    },
+    {
+      "id": "P4",
+      "name": "Violoncello",
+      "instrument": "strings.cello",
+      "bars": 883
+    }
+  ],
+  "bars": 883,
+  "check": {
+    "level": "auto",
+    "barsAddUp": "3532/3532",
+    "date": "2026-12-06"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "sha256": "1e8a0917aaf37a876f49fb88d40ce00f71f2c54f1a76443e4309c01fa4736297",
+      "bytes": 233349,
+      "date": "2026-12-06",
+      "note": "Imported from OpenScore"
+    }
+  ]
+}

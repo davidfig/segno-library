@@ -1,0 +1,27 @@
+{
+  "id": "w-k2ax4k",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in G major, Hob.III:75, Op. 76 No. 1",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "76 No. 1"
+    },
+    {
+      "system": "Hob",
+      "number": "III:75"
+    }
+  ],
+  "key": "G major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

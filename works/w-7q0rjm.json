@@ -1,0 +1,22 @@
+{
+  "id": "w-7q0rjm",
+  "composers": [
+    "p-mwj2sw"
+  ],
+  "title": "String Quartet No. 1, Op. 41 No. 1",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "41 No. 1"
+    }
+  ],
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

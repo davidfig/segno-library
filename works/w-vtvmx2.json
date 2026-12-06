@@ -1,0 +1,27 @@
+{
+  "id": "w-vtvmx2",
+  "composers": [
+    "p-9bkjfx"
+  ],
+  "title": "String Quartet in B minor, Hob.III:68, Op. 64 No. 2",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "64 No. 2"
+    },
+    {
+      "system": "Hob",
+      "number": "III:68"
+    }
+  ],
+  "key": "B minor",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

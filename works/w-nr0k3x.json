@@ -1,0 +1,23 @@
+{
+  "id": "w-nr0k3x",
+  "composers": [
+    "p-32y5vy"
+  ],
+  "title": "String Quartet No. 5 in F major, K.158",
+  "catalogue": [
+    {
+      "system": "K",
+      "number": "158"
+    }
+  ],
+  "key": "F major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 3,
+  "genre": "string quartet"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "w-nzaker",
+  "composers": [
+    "p-dmqbm8"
+  ],
+  "title": "String Quartet",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

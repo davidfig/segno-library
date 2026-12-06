@@ -1,0 +1,16 @@
+{
+  "id": "w-6rvycb",
+  "composers": [
+    "p-yp38jb"
+  ],
+  "title": "String Quartet",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}

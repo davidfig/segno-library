@@ -1,0 +1,23 @@
+{
+  "id": "w-sz2zdf",
+  "composers": [
+    "p-d56re4"
+  ],
+  "title": "String Quartet in E-flat major, Op. 277",
+  "catalogue": [
+    {
+      "system": "Op",
+      "number": "277"
+    }
+  ],
+  "key": "E♭ major",
+  "instrumentation": [
+    "strings.violin",
+    "strings.violin",
+    "strings.viola",
+    "strings.cello"
+  ],
+  "ensemble": "string-quartet",
+  "movements": 4,
+  "genre": "string quartet"
+}
