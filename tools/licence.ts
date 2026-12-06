@@ -55,7 +55,11 @@ export function publicDomain(work: Work, authors: Person[], year = new Date().ge
   const lastDeath = year - LIFE_PLUS - 1 // died this year or earlier
   const lastPublished = year - US_YEARS - 1 // published this year or earlier
   if (!authors.length) return { ok: false, reason: 'no composer recorded' }
-  if (work.dedicated) return { ok: true, basis: `dedicated to the public domain (${work.dedicated.licence}) by its authors` }
+  if (work.dedicated) {
+    const l = LICENCES[work.dedicated.licence]
+    if (!l || !/^(CC0-1\.0|CC-BY-[\d.]+|CC-BY-SA-[\d.]+)$/.test(work.dedicated.licence)) return { ok: false, reason: `the composer's licence ${work.dedicated.licence} isn't one Segno takes for music` }
+    return { ok: true, basis: work.dedicated.licence === 'CC0-1.0' ? 'dedicated to the public domain (CC0) by its authors' : `licensed ${l.name} by its authors` }
+  }
   for (const p of authors) {
     if (p.died === null) return { ok: false, reason: `${p.display} is alive` }
     if (p.died === undefined) return { ok: false, reason: `${p.display}: death year unknown` }
@@ -74,8 +78,13 @@ export function publicDomain(work: Work, authors: Person[], year = new Date().ge
 }
 
 /** Problems with a version's licence, empty when it may be published. */
-export function licenceProblems(version: Version): string[] {
+export function licenceProblems(version: Version, work?: Work): string[] {
   const problems: string[] = []
+  // music its composer licensed (CC BY, CC BY-SA): every version carries that licence on, as share-alike requires and
+  // so the composer is credited; CC BY music may also go out under CC BY-SA
+  const music = work?.dedicated?.licence
+  if (music && music !== 'CC0-1.0' && version.licence.id !== music && !(music.startsWith('CC-BY-') && !music.startsWith('CC-BY-SA') && version.licence.id.startsWith('CC-BY-SA-')))
+    problems.push(`the music is ${music} from its composer, but this version is ${version.licence.id}`)
   const l = LICENCES[version.licence.id]
   if (!l) problems.push(`licence ${version.licence.id} is not on the accepted list`)
   if (l?.attribution && !version.licence.attribution.trim()) problems.push(`${l.name} needs an attribution line`)

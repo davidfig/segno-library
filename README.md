@@ -17,8 +17,10 @@ A version is accepted only if:
 2. **The music is public domain in both the US and life+70 countries:** first published at least 96 years ago (1930
    or earlier, in 2026), and every composer and lyricist died at least 71 years ago (1955 or earlier, in 2026). The
    rule moves forward every 1 January. A version whose work has no publication year passes only if every author died
-   by the US cut-off; otherwise it's held until someone records the year. A new work its authors dedicated to the
-   public domain (CC0, `dedicated` on the work) passes without the age test.
+   by the US cut-off; otherwise it's held until someone records the year. A new work its composer dedicated to the
+   public domain (CC0) or licensed under CC BY or CC BY-SA (`dedicated` on the work) passes without the age test, if
+   the composer granted it, not only the file's typesetter. Every version then carries the composer's licence (CC BY
+   music may go out under CC BY-SA), so the composer is always credited.
 3. **The edition it copies is free too.** A copy of a modern urtext (Henle, Bärenreiter) isn't, even when the composer
    died centuries ago. `basedOn` names the edition.
 

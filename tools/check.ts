@@ -50,7 +50,7 @@ export function checkLibrary(lib: Library, year = new Date().getUTCFullYear()): 
     else if (sha256(readFileSync(file)) !== last.sha256) errors.push(`${where}: score.mxl doesn't match revision ${last.rev}`)
     if (!v.parts.length) errors.push(`${where}: no parts`)
 
-    const reasons = licenceProblems(v)
+    const reasons = licenceProblems(v, work)
     const authors = [...work.composers, ...(work.lyricists ?? [])].map((id) => lib.people.get(id)).filter((p): p is Person => !!p)
     // A file that's public domain by age (a scan of an old edition) needs its editors and arrangers long dead too. A
     // file its makers licensed themselves (CC0, CC BY, …) only needs the music to be public domain.

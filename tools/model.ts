@@ -56,10 +56,12 @@ export interface Work {
   genre?: string
   links?: { wikidata?: string; imslp?: string; mutopia?: string }
   /**
-   * The music itself put in the public domain by its authors (CC0), not by age: new exercises, a living composer's
-   * dedication. Then the age test doesn't apply. `statedAt` is where they said so.
+   * The music itself made free by its authors, not by age: put in the public domain (CC0: new exercises, a living
+   * composer's dedication) or licensed by the composer under CC BY or CC BY-SA. Then the age test doesn't apply, and
+   * every version must carry the composer's licence (tools/licence.ts). `statedAt` is where the composer said so: a
+   * typesetter's licence on a file covers only their own work, never the music.
    */
-  dedicated?: { licence: 'CC0-1.0'; statedAt: string }
+  dedicated?: { licence: string; statedAt: string }
   /** Set when this work turned out to be the same as another. */
   mergedInto?: WorkId
 }

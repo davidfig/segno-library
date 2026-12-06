@@ -102,7 +102,7 @@ const BOOKS: Book[] = [
       genre: 'studies',
       era: 'Modern',
     },
-    subtitle: 'Second Series · First Study (Nos. 1–25) and Etude I (No. 26); more to come',
+    subtitle: 'Second Series · First and Second Studies with Etudes I and II (Nos. 1–45); more to come',
     part: TRUMPET,
     version: {
       kind: 'transcription',
@@ -115,7 +115,7 @@ const BOOKS: Book[] = [
         retrieved: today,
       },
       licence: { id: 'CC0-1.0', attribution: 'Segno, transcribed from the 1912 edition', statedAt: `${REPO}#licence` },
-      check: { level: 'proofread', notes: 'Nos. 1–26 compared bar by bar with the Sibley scan.' },
+      check: { level: 'proofread', notes: 'Nos. 1–45 compared bar by bar with the Sibley scan.' },
     },
     rights: 'Transcribed by Segno from the 1912 edition · CC0 1.0',
   },

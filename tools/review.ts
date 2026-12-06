@@ -143,17 +143,23 @@ export function findings(xml: string): string[] {
 }
 
 /** Engrave the score with Verovio, as Segno does, and save each page as a PNG. */
-async function engrave(xml: string, dir: string): Promise<number> {
+/** Engraves the pages; returns, for each page, the bar numbers on it (as the file numbers them). */
+async function engrave(xml: string, dir: string): Promise<string[][]> {
   const { default: createVerovioModule } = await import('verovio/wasm')
   const { VerovioToolkit } = await import('verovio/esm')
   const tk = new VerovioToolkit(await createVerovioModule())
   // square pages: Quick Look makes square images, and would crop a tall page
-  tk.setOptions({ pageWidth: 2100, pageHeight: 2100, scale: 40, breaks: 'smart', breaksSmartSb: 0, footer: 'none', mnumInterval: 1 })
+  tk.setOptions({ pageWidth: 2100, pageHeight: 2100, scale: 40, breaks: 'smart', breaksSmartSb: 0, footer: 'none', mnumInterval: 1, svgAdditionalAttribute: ['measure@n'] })
   if (!tk.loadData(xml)) throw new Error('Verovio could not read the score')
   const pages = tk.getPageCount()
-  for (let p = 1; p <= pages; p++) writeFileSync(`${dir}/page-${p}.svg`, tk.renderToSVG(p))
+  const bars: string[][] = []
+  for (let p = 1; p <= pages; p++) {
+    const svg = tk.renderToSVG(p)
+    writeFileSync(`${dir}/page-${p}.svg`, svg)
+    bars.push([...new Set([...svg.matchAll(/class="measure[^"]*"[^>]*data-n="([^"]+)"/g)].map((m) => m[1]!))])
+  }
   toPng(dir, 'page-')
-  return pages
+  return bars
 }
 
 /** SVG → PNG with Quick Look (macOS), 1600 pixels wide. */
@@ -183,7 +189,9 @@ async function packet(id: string | undefined, args: string[]) {
   const dir = path('cache', 'review', v.id)
   rmSync(dir, { recursive: true, force: true })
   mkdirSync(dir, { recursive: true })
-  const pages = await engrave(xml, dir)
+  const pageBars = await engrave(xml, dir)
+  const pages = pageBars.length
+  const pagesWith = (bar: string) => pageBars.flatMap((b, i) => (b.includes(bar) ? [i + 1] : [])).join(',')
   const source = args[args.indexOf('--source') + 1]
   let sourcePages = 0
   if (args.includes('--source') && source) {
@@ -199,13 +207,17 @@ async function packet(id: string | undefined, args: string[]) {
   const md = [
     `# Review packet: ${work.title} (${v.id}, revision ${v.revisions.at(-1)!.rev})`,
     '',
-    `- Work: ${work.title}${work.catalogue ? ` (${work.catalogue})` : ''}, ${composers}; published ${work.published ?? '?'}; ${work.movements ?? '?'} movements`,
+    `- Work: ${work.title}${work.catalogue ? ` (${Object.values(work.catalogue).join(', ')})` : ''}, ${composers}; published ${work.published ?? '?'}; ${work.movements ?? '?'} movements`,
     `- Version: ${v.kind}${v.basedOn?.edition ? `, based on ${v.basedOn.edition}` : ''}; from ${v.source.site} (${v.source.url}); converted by ${v.conversion.method}`,
     `- Licence: ${v.licence.id}, "${v.licence.attribution}"`,
     `- The file says: title "${facts.title || facts.movementTitle}", composer "${facts.composer}", rights "${facts.rights}"`,
     `- Parts: ${facts.parts.map((p) => `${p.name} (${p.bars} bars)`).join(', ')}`,
-    `- Bars that add up: ${facts.check.addUp}/${facts.check.total}${facts.check.off.length ? `; not: ${facts.check.off.slice(0, 20).map((o) => `${o.part} bar ${o.bar} (#${o.index}) ${o.got} of ${o.want}`).join('; ')}` : ''}`,
+    `- Bars that add up: ${facts.check.addUp}/${facts.check.total}${facts.check.off.length ? `; not: ${facts.check.off.slice(0, 20).map((o) => `${o.part} bar ${o.bar} (#${o.index}, page ${pagesWith(o.bar) || '?'}) ${o.got} of ${o.want}`).join('; ')}` : ''}`,
     `- Pages: ${pages} engraved (page-N.png)${sourcePages ? `, ${sourcePages} from the source (source-N.png)` : ', no source pages'}`,
+    '',
+    '## Bars on each page',
+    '',
+    ...pageBars.map((b, i) => `- page ${i + 1}: ${b.length ? `${b[0]}–${b.at(-1)}` : '—'}`),
     '',
     '## Look at',
     '',

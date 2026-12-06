@@ -26,15 +26,15 @@
   },
   "check": {
     "level": "proofread",
-    "barsAddUp": "142/142",
+    "barsAddUp": "241/241",
     "date": "2026-12-06",
-    "notes": "Nos. 1–26 compared bar by bar with the Sibley scan.",
+    "notes": "Nos. 1–45 compared bar by bar with the Sibley scan.",
     "review": {
       "by": "Claude (claude-opus-5-5), AI review",
       "date": "2026-12-06",
-      "rev": 1,
+      "rev": 2,
       "verdict": "pass",
-      "notes": "Every bar of Nos. 1–25 and Etude I (No. 26) compared with the 1912 Sibley scan: notes, accidentals, slurs, hairpins, pp, repeats, final notes and fermatas all match. Differences are engraving only: the scan restates 3/4 at each exercise and prints no courtesy naturals in the etude; the tempo mark is shortened from 'from ♩=160 to ♩.=112'."
+      "notes": "Revision with Nos. 27–45 added. Second Study (Nos. 27–44): each exercise's figure, key, accents, slur, repeat and closing half note compared with scan page 8–9; Etude II (No. 45) read bar by bar at 600 dpi (incl. the chromatic bar 6 and the closing descent) and compared on the page. Nos. 1–26 unchanged from the last review. Engraving only: the scan's reminder accidentals on first notes are left out; Verovio puts each exercise's closing bar on its own line."
     }
   },
   "conversion": {
@@ -47,10 +47,10 @@
       "id": "P1",
       "name": "Trumpet in B♭",
       "instrument": "brass.trumpet",
-      "bars": 142
+      "bars": 241
     }
   ],
-  "bars": 142,
+  "bars": 241,
   "revisions": [
     {
       "rev": 1,
@@ -58,6 +58,13 @@
       "bytes": 4584,
       "date": "2026-12-06",
       "note": "Converted from LilyPond"
+    },
+    {
+      "rev": 2,
+      "sha256": "427f961e53635ea91906b51089ef92db24931be3220cd5fbf0da7a3b2df27f72",
+      "bytes": 7209,
+      "date": "2026-12-06",
+      "note": "Source or converter changed"
     }
   ]
 }
